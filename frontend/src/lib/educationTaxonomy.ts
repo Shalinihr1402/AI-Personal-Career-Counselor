@@ -80,6 +80,7 @@ export interface CertificationOrCourse {
 }
 
 export interface EducationDetails {
+  education_stage?: string;
   education_level: EducationLevel;
   education_status?: EducationStatus | '';
   degree: string;
@@ -90,6 +91,7 @@ export interface EducationDetails {
   study_stage_type: StudyStageType;
   study_stage_value: string;
   graduation_year?: string;
+  completion_year?: string;
   last_attended_stage?: string;
   highest_qualification?: string;
   gap_year_reason?: string;

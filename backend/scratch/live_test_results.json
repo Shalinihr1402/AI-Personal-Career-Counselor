@@ -1,0 +1,184 @@
+[
+  {
+    "query": "Java",
+    "total": 33,
+    "top_1": "Computer Programmers",
+    "top_1_field": "Technology & Computer Science",
+    "matched_alias": "Java Developer",
+    "top_5": [
+      "Computer Programmers",
+      "Web Administrators",
+      "Database Architects",
+      "Computer Science Teachers, Postsecondary",
+      "Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists"
+    ]
+  },
+  {
+    "query": "JavaScript",
+    "total": 36,
+    "top_1": "Web Developers",
+    "top_1_field": "Technology & Computer Science",
+    "matched_alias": "JavaScript Developer",
+    "top_5": [
+      "Web Developers",
+      "Web Administrators",
+      "Frontend Developer",
+      "Software Quality Assurance Analysts and Testers",
+      "Geographic Information Systems Technologists and Technicians"
+    ]
+  },
+  {
+    "query": "Frontend Developer",
+    "total": 31,
+    "top_1": "Frontend Developer",
+    "top_1_field": "Technology",
+    "matched_alias": "N/A",
+    "top_5": [
+      "Frontend Developer",
+      "Web and Digital Interface Designers",
+      "Web Developers",
+      "Software Developers",
+      "Project Management Specialists"
+    ]
+  },
+  {
+    "query": "Backend Developer",
+    "total": 31,
+    "top_1": "Web Developers",
+    "top_1_field": "Technology & Computer Science",
+    "matched_alias": "Back End Developer",
+    "top_5": [
+      "Web Developers",
+      "Software Developers",
+      "Computer Programmers",
+      "Blockchain Engineers",
+      "Database Architects"
+    ]
+  },
+  {
+    "query": "Architecture",
+    "total": 55,
+    "top_1": "Architecture Teachers, Postsecondary",
+    "top_1_field": "Education & Training",
+    "matched_alias": "Architecture Professor",
+    "top_5": [
+      "Architecture Teachers, Postsecondary",
+      "Architectural and Civil Drafters",
+      "Architectural and Engineering Managers",
+      "Architects, Except Landscape and Naval",
+      "Landscape Architects"
+    ]
+  },
+  {
+    "query": "Accounting",
+    "total": 65,
+    "top_1": "Bookkeeping, Accounting, and Auditing Clerks",
+    "top_1_field": "Operations & Administration",
+    "matched_alias": "Accounting Assistant",
+    "top_5": [
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Accountants and Auditors",
+      "Energy Auditors",
+      "Financial Managers",
+      "Payroll and Timekeeping Clerks"
+    ]
+  },
+  {
+    "query": "Acting",
+    "total": 33,
+    "top_1": "Actors",
+    "top_1_field": "Arts, Design & Media",
+    "matched_alias": "Actress",
+    "top_5": [
+      "Actors",
+      "Self-Enrichment Teachers",
+      "Entertainers and Performers, Sports and Related Workers, All Other",
+      "Musicians and Singers",
+      "Dancers"
+    ]
+  },
+  {
+    "query": "Biology",
+    "total": 40,
+    "top_1": "Molecular and Cellular Biologists",
+    "top_1_field": "Physical & Life Sciences",
+    "matched_alias": "Biology Researcher",
+    "top_5": [
+      "Molecular and Cellular Biologists",
+      "Biologists",
+      "Biological Technicians",
+      "Biological Scientists, All Other",
+      "Zoologists and Wildlife Biologists"
+    ]
+  },
+  {
+    "query": "Psychology",
+    "total": 33,
+    "top_1": "Psychology Teachers, Postsecondary",
+    "top_1_field": "Education & Training",
+    "matched_alias": "Clinical Psychology Professor",
+    "top_5": [
+      "Psychology Teachers, Postsecondary",
+      "School Psychologists",
+      "Industrial-Organizational Psychologists",
+      "Psychologists, All Other",
+      "Clinical and Counseling Psychologists"
+    ]
+  },
+  {
+    "query": "Doctor",
+    "total": 54,
+    "top_1": "Physicians, All Other",
+    "top_1_field": "Healthcare & Medicine",
+    "matched_alias": "Doctor",
+    "top_5": [
+      "Physicians, All Other",
+      "Family Medicine Physicians",
+      "General Internal Medicine Physicians",
+      "Naturopathic Physicians",
+      "Emergency Medicine Physicians"
+    ]
+  },
+  {
+    "query": "Physiotherapist",
+    "total": 30,
+    "top_1": "Physical Therapists",
+    "top_1_field": "Healthcare & Medicine",
+    "matched_alias": "Physiotherapist",
+    "top_5": [
+      "Physical Therapists",
+      "Physical Therapist Aides",
+      "Physical Therapist Assistants",
+      "Physical Medicine and Rehabilitation Physicians",
+      "Exercise Physiologists"
+    ]
+  },
+  {
+    "query": "Film Director",
+    "total": 110,
+    "top_1": "Producers and Directors",
+    "top_1_field": "Arts, Design & Media",
+    "matched_alias": "Artistic Director",
+    "top_5": [
+      "Producers and Directors",
+      "Film and Video Editors",
+      "Camera Operators, Television, Video, and Film",
+      "Art Directors",
+      "Media Technical Directors/Managers"
+    ]
+  },
+  {
+    "query": "Legal Researcher",
+    "total": 31,
+    "top_1": "Lawyer",
+    "top_1_field": "Legal",
+    "matched_alias": "N/A",
+    "top_5": [
+      "Lawyer",
+      "Paralegals and Legal Assistants",
+      "Lawyers",
+      "Legal Secretaries and Administrative Assistants",
+      "Judicial Law Clerks"
+    ]
+  }
+]

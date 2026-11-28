@@ -9,6 +9,8 @@ Output:
 """
 
 import os
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
 import json
 import time
 from pathlib import Path
@@ -26,14 +28,17 @@ MODEL_NAME = "all-MiniLM-L6-v2"
 def create_career_document(career: dict) -> str:
     """Create a rich, structured text representation of the career for semantic embedding."""
     title = career.get("title", "")
+    alts = ", ".join(career.get("alternate_titles", [])[:10])
     field = career.get("field", "")
     desc = career.get("description", "")
     skills = ", ".join(career.get("skills", []))
     tools = ", ".join(career.get("software_tools", []))
     riasec = career.get("riasec_code", "")
 
+    alts_part = f"Alternate and Reported Job Titles: {alts}. " if alts else ""
     return (
         f"Career Title: {title}. "
+        f"{alts_part}"
         f"Industry Field: {field}. "
         f"Holland RIASEC Code: {riasec}. "
         f"Core Summary: {desc} "
@@ -58,6 +63,7 @@ def generate_career_embeddings():
             "soc_code": c.get("soc_code"),
             "slug": c.get("slug"),
             "title": c.get("title"),
+            "alternate_titles": c.get("alternate_titles", [])[:8],
             "field": c.get("field"),
             "riasec_code": c.get("riasec_code"),
             "salary_inr": c.get("salary_inr"),

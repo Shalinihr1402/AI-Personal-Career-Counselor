@@ -77,6 +77,10 @@ class ClassifiedEducation:
     clarification_prompt: Optional[str] = None
     suggested_domains: List[str] = field(default_factory=list)
     is_custom_or_unfamiliar: bool = False
+    education_status: Optional[str] = None
+    completion_year: Optional[str] = None
+    stream: Optional[str] = None
+    institution: Optional[str] = None
     metadata: Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
@@ -372,6 +376,36 @@ DEGREE_DEFINITIONS: Dict[str, Dict[str, Any]] = {
         "outcomes": ["Direct industry sector job-readiness with university degree credentials"],
     },
 
+    # Arts, Humanities & Social Sciences
+    "ba": {
+        "level": EducationLevel.UNDERGRADUATE,
+        "name": "Bachelor of Arts (B.A.)",
+        "domain": AcademicDomain.ARTS_HUMANITIES,
+        "aliases": [
+            "bachelor of arts (honours)", "bachelor of arts (hons)", "bachelor of arts",
+            "b.a. (honours)", "b.a (honours)", "b.a. (hons)", "b.a (hons)", "ba (honours)", "ba (hons)",
+            "ba hons", "b.a. hons", "b.a hons", "b.a.", "b.a", "b a", "ba"
+        ],
+        "default_specialization": "Humanities & Social Sciences",
+        "subjects": ["Critical Discourse Analysis", "Social Systems & Institutions", "Qualitative Research Methods", "Applied Ethics", "Historical Context Analysis"],
+        "skills": ["Qualitative Research", "Critical Analysis", "Discourse Evaluation", "Written Communication", "Human Behavior Evaluation"],
+        "outcomes": ["Humanities and social system evaluation", "Evidence-based qualitative analysis and public discourse synthesis"],
+    },
+    "ma": {
+        "level": EducationLevel.POSTGRADUATE,
+        "name": "Master of Arts (M.A.)",
+        "domain": AcademicDomain.ARTS_HUMANITIES,
+        "aliases": [
+            "master of arts (honours)", "master of arts (hons)", "master of arts",
+            "m.a. (honours)", "m.a (honours)", "m.a. (hons)", "m.a (hons)", "ma (honours)", "ma (hons)",
+            "ma hons", "m.a. hons", "m.a hons", "m.a.", "m.a", "m a", "ma"
+        ],
+        "default_specialization": "Advanced Humanities & Social Sciences",
+        "subjects": ["Advanced Theoretical Epistemology", "Qualitative & Mixed Research Methodologies", "Independent Dissertation", "Critical Theory & Applied Analysis"],
+        "skills": ["Advanced Qualitative Research", "Theoretical Synthesis", "Institutional Policy Formulation", "Academic Research & Writing"],
+        "outcomes": ["Original qualitative research in specialized social sciences discipline", "Readiness for academic, research, institutional policy, or licensed practitioner pathways"],
+    },
+
     # Professional Certifications
     "chartered_accountant": {
         "level": EducationLevel.PROFESSIONAL_CERTIFICATION,
@@ -483,33 +517,56 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
     raw_spec = None
     raw_stream = None
     raw_board = None
+    raw_course = None
+    raw_year = None
+    raw_institution = None
     raw_subjects: List[str] = []
     free_text_parts: List[str] = []
 
     if isinstance(input_data, dict):
-        raw_level = input_data.get("education_level") or input_data.get("educationStage")
-        raw_status = input_data.get("education_status")
+        raw_level = input_data.get("education_level") or input_data.get("educationStage") or input_data.get("education_stage")
+        raw_status = input_data.get("education_status") or input_data.get("status")
         raw_degree = (
             input_data.get("degree_other") if input_data.get("degree") == "other"
             else input_data.get("degree") or input_data.get("education") or input_data.get("qualification")
         )
         raw_spec = input_data.get("specialization_other") if input_data.get("specialization") in ["Other", "other"] else input_data.get("specialization")
-        raw_stream = input_data.get("school_stream")
+        raw_stream = input_data.get("school_stream") or input_data.get("streamOrBranch") or input_data.get("stream")
         raw_board = input_data.get("school_board_other") if input_data.get("school_board") == "other" else input_data.get("school_board")
         raw_course = input_data.get("course") or input_data.get("education") or input_data.get("qualification")
+        raw_year = input_data.get("completion_year") or input_data.get("year_of_study") or input_data.get("year")
+        raw_institution = input_data.get("institution") or input_data.get("college")
 
         if isinstance(input_data.get("favorite_subjects"), list):
             raw_subjects.extend(input_data.get("favorite_subjects"))
         if isinstance(input_data.get("subject_combination"), str) and input_data.get("subject_combination").strip():
             raw_subjects.append(input_data.get("subject_combination").strip())
 
-        for v in [raw_level, raw_degree, raw_spec, raw_stream, raw_course, input_data.get("education"), input_data.get("institution")]:
+        for v in [raw_level, raw_degree, raw_spec, raw_stream, raw_course, input_data.get("education"), raw_institution]:
             if isinstance(v, str) and v.strip():
                 free_text_parts.append(v.strip())
         combined_text = " ".join(free_text_parts).lower()
     elif isinstance(input_data, str):
         combined_text = input_data.strip().lower()
         free_text_parts.append(input_data)
+        raw_course = input_data.strip()
+        # Parse common delimiter formats like "MCA — Graduated 2024" or "B.A. Psychology — Graduated 2024"
+        if "—" in input_data or "-" in input_data:
+            parts = [p.strip() for p in re.split(r"[—-]", input_data) if p.strip()]
+            if len(parts) >= 2:
+                raw_degree = parts[0]
+                for p in parts[1:]:
+                    p_lower = p.lower()
+                    if any(w in p_lower for w in ["graduated", "pursuing", "year", "202", "201"]):
+                        raw_year = p
+                        if "pursuing" in p_lower:
+                            raw_status = "pursuing"
+                        elif "graduated" in p_lower or "completed" in p_lower:
+                            raw_status = "completed"
+                    elif not raw_spec and len(p) > 2:
+                        raw_spec = p
+        if not raw_degree:
+            raw_degree = input_data.strip()
     else:
         combined_text = ""
 
@@ -530,6 +587,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             primary_skills=["Basic Numeracy", "Scientific Curiosity", "Reading Comprehension"],
             learning_outcomes=["Foundational academic exploration", "Interest identification across diverse subjects"],
             confidence=0.95,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     if raw_level == "sslc_10th" or any(w in combined_text for w in ["class 10", "10th", "sslc", "matriculation", "icse", "cbse 10"]):
@@ -556,6 +623,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             primary_skills=["Foundational Mathematics", "General Science Principles", "Social Studies Context"],
             learning_outcomes=["Eligibility for 11th/12th stream selection or 3-year polytechnic diploma"],
             confidence=0.95,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     if raw_level in ["puc_12th", "higher_secondary"] or any(w in combined_text for w in ["class 12", "12th", "puc", "intermediate", "hsc", "11th"]):
@@ -586,15 +663,41 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             primary_skills=cfg["skills"],
             learning_outcomes=cfg["outcomes"],
             confidence=0.95,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream or stream_key,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream or stream_key,
+                "institution": raw_institution,
+            },
         )
 
     # =========================================================================
     # PASS 2: ITI & VOCATIONAL TRADES
     # =========================================================================
-    if raw_level == "iti_vocational" or any(w in combined_text for w in ["iti", "industrial training institute", "trade certificate"]):
+    # Must only match explicit ITI trades / Industrial Training Institute qualifications.
+    # Word boundary matching is strictly enforced to avoid substring false positives
+    # (e.g. "iti" inside "humanities", "critical", "activity", "auditing").
+    is_iti = False
+    if raw_level in ["iti_vocational", "iti"]:
+        is_iti = True
+    elif any(phrase in combined_text for phrase in ["industrial training institute", "trade certificate", "craftsman training scheme", "cts trade"]):
+        is_iti = True
+    elif raw_degree and re.search(r"\b(?:iti|i\.t\.i\.?)\b", raw_degree, re.IGNORECASE):
+        is_iti = True
+    elif raw_course and re.search(r"\b(?:iti|i\.t\.i\.?)\b", raw_course, re.IGNORECASE):
+        is_iti = True
+    elif not raw_degree and not raw_level and re.search(r"\b(?:iti|i\.t\.i\.?)\b", combined_text, re.IGNORECASE):
+        is_iti = True
+
+    if is_iti:
         trade_key = "electrician"
+        search_target = f"{raw_spec or ''} {raw_course or ''} {combined_text}".lower()
         for t_k, t_val in ITI_TRADES.items():
-            if t_k in combined_text or t_val["name"].lower() in combined_text or (raw_spec and t_k in raw_spec.lower()):
+            if re.search(rf"\b{re.escape(t_k)}\b", search_target) or t_val["name"].lower() in search_target:
                 trade_key = t_k
                 break
 
@@ -612,6 +715,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             primary_skills=trade_info["skills"],
             learning_outcomes=trade_info["outcomes"],
             confidence=0.95,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     # =========================================================================
@@ -659,6 +772,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             primary_skills=skills,
             learning_outcomes=outcomes,
             confidence=0.95 if spec else 0.85,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     # =========================================================================
@@ -680,7 +803,8 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
         alias_candidates.sort(key=lambda x: -x[0])
 
         for _, alias, deg_id, deg_cfg in alias_candidates:
-            pattern = rf"\b{re.escape(alias)}\b"
+            clean_alias = re.escape(alias)
+            pattern = rf"(?:\b|^){clean_alias}(?:\b|\.|\s|$)"
             if re.search(pattern, combined_text):
                 matched_deg_id = deg_id
                 matched_deg_cfg = deg_cfg
@@ -695,7 +819,10 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             for cand_spec in [
                 "computer science", "information technology", "artificial intelligence", "data science",
                 "mechanical", "civil", "electrical", "electronics", "biotechnology", "microbiology",
-                "renewable energy management", "renewable energy", "finance", "marketing", "operations", "agriculture"
+                "renewable energy management", "renewable energy", "finance", "marketing", "operations", "agriculture",
+                "psychology", "clinical psychology", "counseling psychology", "sociology", "political science",
+                "economics", "english", "history", "philosophy", "journalism", "mass communication",
+                "physics", "chemistry", "mathematics", "biology", "zoology", "botany", "life sciences"
             ]:
                 if cand_spec in combined_text:
                     spec = cand_spec.title()
@@ -703,13 +830,19 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
 
         # Domain override based on specialization (e.g. M.Sc Biotechnology -> pure_applied_sciences)
         domain = deg_cfg["domain"]
+        spec_text = (raw_spec or spec or "").lower()
         if deg_id in ["bsc", "msc"]:
-            if any(w in combined_text for w in ["biotech", "microbiology", "genetics"]):
+            if any(w in spec_text for w in ["biotech", "microbiology", "genetics", "biology", "zoology", "botany", "life science"]):
                 domain = AcademicDomain.PURE_APPLIED_SCIENCES
-            elif "computer" in combined_text or "it" in combined_text:
+            elif any(w in spec_text for w in ["computer", "information tech", "data science", "software"]) or re.search(r"\b(?:it|cs)\b", spec_text):
                 domain = AcademicDomain.COMPUTER_APPLICATIONS
-            elif "agri" in combined_text:
+            elif "agri" in spec_text:
                 domain = AcademicDomain.AGRICULTURE_ALLIED
+        elif deg_id in ["ba", "ma"]:
+            if any(w in combined_text for w in ["journalism", "mass comm", "media", "film"]):
+                domain = AcademicDomain.DESIGN_CREATIVE_ARTS
+            else:
+                domain = AcademicDomain.ARTS_HUMANITIES
 
         subjects = list(deg_cfg.get("subjects", []))
         if spec and spec != "General" and not any(spec.lower() in s.lower() for s in subjects):
@@ -719,6 +852,8 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
         outcomes = list(deg_cfg.get("outcomes", []))
 
         stage = "degree_ug" if deg_cfg["level"] == EducationLevel.UNDERGRADUATE else "postgrad"
+        short_code = deg_cfg["aliases"][0].upper() if len(deg_cfg["aliases"][0]) <= 5 else deg_cfg["aliases"][0].title()
+        course_stream_str = f"{short_code} in {spec}" if spec and spec != "General" else short_code
 
         return ClassifiedEducation(
             level=deg_cfg["level"].value,
@@ -726,13 +861,23 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             qualification_name=deg_cfg["name"],
             domain=domain.value,
             domain_name=DOMAIN_DISPLAY_NAMES[domain],
-            course_or_stream=deg_cfg["aliases"][0].upper() if len(deg_cfg["aliases"][0]) <= 5 else deg_cfg["aliases"][0].title(),
+            course_or_stream=course_stream_str,
             specialization=spec,
             subjects=subjects,
             academic_stage=stage,
             primary_skills=skills,
             learning_outcomes=outcomes,
             confidence=0.95,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     # =========================================================================
@@ -764,6 +909,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             learning_outcomes=outcomes,
             confidence=0.88,
             is_custom_or_unfamiliar=False,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     # =========================================================================
@@ -800,6 +955,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
             confidence=0.78,
             requires_clarification=False,
             is_custom_or_unfamiliar=True,
+            education_status=raw_status,
+            completion_year=raw_year,
+            stream=raw_stream,
+            institution=raw_institution,
+            metadata={
+                "education_status": raw_status,
+                "completion_year": raw_year,
+                "stream": raw_stream,
+                "institution": raw_institution,
+            },
         )
 
     # Completely unknown / low confidence fallback -> Request clarification without rejecting!
@@ -827,6 +992,16 @@ def classify_education(input_data: Any) -> ClassifiedEducation:
         learning_outcomes=["Interdisciplinary learning pathway"],
         confidence=0.45,
         requires_clarification=True,
+        education_status=raw_status,
+        completion_year=raw_year,
+        stream=raw_stream,
+        institution=raw_institution,
+        metadata={
+            "education_status": raw_status,
+            "completion_year": raw_year,
+            "stream": raw_stream,
+            "institution": raw_institution,
+        },
         clarification_prompt=(
             f"We noticed your qualification '{unrecognized_label}' is unique or specialized. "
             "Please confirm your broad academic domain to ensure your career assessment is tailored accurately."

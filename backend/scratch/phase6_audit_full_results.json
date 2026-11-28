@@ -1,0 +1,2202 @@
+{
+  "audit_a": [
+    {
+      "profile_name": "MCA -> Psychology",
+      "declared_goals": [
+        "Psychologist",
+        "Mental Health Counselor"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Health Informatics Specialists",
+          "score": 0.8452,
+          "relation": "hybrid",
+          "relation_label": "Hybrid Pathway",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 2,
+          "title": "Computer Systems Analysts",
+          "score": 0.7573,
+          "relation": "exploratory",
+          "relation_label": "Exploratory Match",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 3,
+          "title": "Clinical Data Managers",
+          "score": 0.7331,
+          "relation": "exploratory",
+          "relation_label": "Exploratory Match",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 4,
+          "title": "Mathematicians",
+          "score": 0.6929,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 5,
+          "title": "School Psychologists",
+          "score": 0.6771,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Clinical and Counseling Psychologists",
+          "rank": 11,
+          "score": 0.6535,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.7631474733352661,
+            "goal": 0.98,
+            "interest": 1.0,
+            "skills": 0.2222,
+            "riasec": 0.34848484848484845,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Psychologist Mental Health Counselor'. Leverages your technical proficiency in Active Listening."
+        },
+        {
+          "target_title": "School Psychologists",
+          "rank": 5,
+          "score": 0.6771,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.8477187752723694,
+            "goal": 0.95,
+            "interest": 1.0,
+            "skills": 0.2222,
+            "riasec": 0.34848484848484845,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal in psychology and mental health counseling. Leverages your technical proficiency in Active Listening."
+        },
+        {
+          "target_title": "Mental Health Counselors",
+          "rank": 19,
+          "score": 0.6261,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.7705655694007874,
+            "goal": 0.98,
+            "interest": 0.7,
+            "skills": 0.2222,
+            "riasec": 0.34848484848484845,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Psychologist Mental Health Counselor'. Leverages your technical proficiency in Active Listening."
+        }
+      ]
+    },
+    {
+      "profile_name": "B.Com -> Software Development",
+      "declared_goals": [
+        "Software Developer",
+        "Web Developer"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Software Developers",
+          "score": 0.8245,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 2,
+          "title": "Web Developers",
+          "score": 0.7779,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 3,
+          "title": "Computer Systems Analysts",
+          "score": 0.6826,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 4,
+          "title": "Computer Programmers",
+          "score": 0.6614,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 5,
+          "title": "Web Administrators",
+          "score": 0.648,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Software Developers",
+          "rank": 1,
+          "score": 0.8245,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.7151716351509094,
+            "goal": 0.98,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.33203125,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Software Developer Web Developer'. Directly leverages your demonstrated experience with JavaScript, React, Python in projects (E-Commerce Accounting Portal)."
+        },
+        {
+          "target_title": "Web Developers",
+          "rank": 2,
+          "score": 0.7779,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.7310442328453064,
+            "goal": 0.98,
+            "interest": 0.7,
+            "skills": 0.9009,
+            "riasec": 0.30859375,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Software Developer Web Developer'. Directly leverages your demonstrated experience with JavaScript, React, Git in projects (E-Commerce Accounting Portal)."
+        },
+        {
+          "target_title": "Computer Programmers",
+          "rank": 4,
+          "score": 0.6614,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "breakdown": {
+            "semantic": 0.8385919332504272,
+            "goal": 0.95,
+            "interest": 1.0,
+            "skills": 0.1802,
+            "riasec": 0.328125,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal in software engineering. Leverages your technical proficiency in Git."
+        }
+      ]
+    },
+    {
+      "profile_name": "B.Sc Biology -> Data Science",
+      "declared_goals": [
+        "Data Scientist",
+        "Data Analyst"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Data Scientists",
+          "score": 0.7965,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 2,
+          "title": "Biostatisticians",
+          "score": 0.7944,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 3,
+          "title": "Statisticians",
+          "score": 0.7817,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 4,
+          "title": "Biologists",
+          "score": 0.7675,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 5,
+          "title": "Medical Scientists, Except Epidemiologists",
+          "score": 0.7417,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Data Scientists",
+          "rank": 1,
+          "score": 0.7965,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.6292408108711243,
+            "goal": 0.98,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.35245901639344257,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Data Scientist Data Analyst'. Directly leverages your demonstrated experience with Python, Pandas, SQL in projects (Genomic Sequence Clustering)."
+        },
+        {
+          "target_title": "Biostatisticians",
+          "rank": 2,
+          "score": 0.7944,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "breakdown": {
+            "semantic": 0.9743676781654358,
+            "goal": 0.7,
+            "interest": 0.95,
+            "skills": 0.7327,
+            "riasec": 0.35245901639344257,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Belongs to the computing and data technology family aligned with your goal. Directly leverages your demonstrated experience with Python, Statistics in projects (Genomic Sequence Clustering)."
+        },
+        {
+          "target_title": "Bioinformatics Scientists",
+          "rank": 13,
+          "score": 0.6517,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.999998152256012,
+            "goal": 0.98,
+            "interest": 0.7,
+            "skills": 0.0,
+            "riasec": 0.35655737704918034,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Data Scientist Data Analyst'. Aligns with your personal interest in Data Science."
+        }
+      ]
+    },
+    {
+      "profile_name": "B.A. English -> Digital Marketing",
+      "declared_goals": [
+        "Digital Marketing Specialist",
+        "Content Strategist"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Search Marketing Strategists",
+          "score": 0.9232,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 2,
+          "title": "Market Research Analysts and Marketing Specialists",
+          "score": 0.8931,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 3,
+          "title": "Writers and Authors",
+          "score": 0.8117,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 4,
+          "title": "Technical Writers",
+          "score": 0.7976,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 5,
+          "title": "Public Relations Specialists",
+          "score": 0.7782,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Search Marketing Strategists",
+          "rank": 1,
+          "score": 0.9232,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.9999982714653015,
+            "goal": 0.98,
+            "interest": 1.0,
+            "skills": 1.0,
+            "riasec": 0.2723880597014925,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Digital Marketing Specialist Content Strategist'. Directly leverages your demonstrated experience with SEO, Social Media Strategy, Google Analytics in projects (Brand Content Marketing Campaign)."
+        },
+        {
+          "target_title": "Market Research Analysts and Marketing Specialists",
+          "rank": 2,
+          "score": 0.8931,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.928075909614563,
+            "goal": 0.98,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.2723880597014925,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Digital Marketing Specialist Content Strategist'. Directly leverages your demonstrated experience with Content Writing, Copywriting, SEO in projects (Brand Content Marketing Campaign)."
+        }
+      ]
+    },
+    {
+      "profile_name": "Mechanical Diploma -> Web Development",
+      "declared_goals": [
+        "Web Developer",
+        "Frontend Developer"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Web and Digital Interface Designers",
+          "score": 0.8503,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 2,
+          "title": "Software Developers",
+          "score": 0.848,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 3,
+          "title": "Web Developers",
+          "score": 0.8306,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 4,
+          "title": "Web Administrators",
+          "score": 0.8119,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 5,
+          "title": "Video Game Designers",
+          "score": 0.7846,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Web Developers",
+          "rank": 3,
+          "score": 0.8306,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.8176021575927734,
+            "goal": 0.98,
+            "interest": 0.7,
+            "skills": 1.0,
+            "riasec": 0.2846153846153846,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Web Developer Frontend Developer'. Directly leverages your demonstrated experience with HTML, CSS, JavaScript in projects (Equipment Inventory Dashboard)."
+        },
+        {
+          "target_title": "Web and Digital Interface Designers",
+          "rank": 1,
+          "score": 0.8503,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "breakdown": {
+            "semantic": 0.9338658452033997,
+            "goal": 0.75,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.28461538461538466,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Shares core software engineering architecture and development principles. Directly leverages your demonstrated experience with HTML, CSS, JavaScript in projects (Equipment Inventory Dashboard)."
+        },
+        {
+          "target_title": "Software Developers",
+          "rank": 2,
+          "score": 0.848,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.773740828037262,
+            "goal": 0.98,
+            "interest": 1.0,
+            "skills": 1.0,
+            "riasec": 0.31153846153846154,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Web Developer Frontend Developer'. Directly leverages your demonstrated experience with JavaScript, React in projects (Equipment Inventory Dashboard)."
+        }
+      ]
+    },
+    {
+      "profile_name": "B.Sc Physics -> AI/ML",
+      "declared_goals": [
+        "Machine Learning Engineer",
+        "AI Researcher"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Data Scientists",
+          "score": 0.7775,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 2,
+          "title": "Bioengineers and Biomedical Engineers",
+          "score": 0.6678,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 3,
+          "title": "Mathematicians",
+          "score": 0.662,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 4,
+          "title": "Electronics Engineers, Except Computer",
+          "score": 0.6543,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 5,
+          "title": "Photonics Engineers",
+          "score": 0.6385,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Data Scientists",
+          "rank": 1,
+          "score": 0.7775,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "breakdown": {
+            "semantic": 0.5809088945388794,
+            "goal": 0.98,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.33203125,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Machine Learning Engineer AI Researcher'. Directly leverages your demonstrated experience with Python, PyTorch in projects (Quantum Simulation Neural Network)."
+        },
+        {
+          "target_title": "Computer and Information Research Scientists",
+          "rank": null,
+          "score": null,
+          "relation": null,
+          "relation_label": null,
+          "breakdown": null,
+          "why_it_fits": null
+        },
+        {
+          "target_title": "Software Developers",
+          "rank": 12,
+          "score": 0.564,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "breakdown": {
+            "semantic": 0.6068189740180969,
+            "goal": 0.95,
+            "interest": 0.15,
+            "skills": 0.4444,
+            "riasec": 0.35546875,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly aligns with your explicit career goal in AI/ML and software engineering. Directly leverages your demonstrated experience with Python in projects (Quantum Simulation Neural Network)."
+        }
+      ]
+    },
+    {
+      "profile_name": "BCA -> Graphic Design",
+      "declared_goals": [
+        "Graphic Designer",
+        "UI/UX Designer"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Video Game Designers",
+          "score": 0.9178,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 2,
+          "title": "Web and Digital Interface Designers",
+          "score": 0.9059,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 3,
+          "title": "Graphic Designers",
+          "score": 0.8982,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 4,
+          "title": "Commercial and Industrial Designers",
+          "score": 0.8712,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 5,
+          "title": "Interior Designers",
+          "score": 0.7818,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Graphic Designers",
+          "rank": 3,
+          "score": 0.8982,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.9131417274475098,
+            "goal": 0.98,
+            "interest": 1.0,
+            "skills": 1.0,
+            "riasec": 0.32575757575757575,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal of 'Graphic Designer UI/UX Designer'. Directly leverages your demonstrated experience with Figma, Adobe Photoshop, Illustrator in projects (Mobile App UI Design System)."
+        },
+        {
+          "target_title": "Web and Digital Interface Designers",
+          "rank": 2,
+          "score": 0.9059,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.9740859866142273,
+            "goal": 0.95,
+            "interest": 0.95,
+            "skills": 1.0,
+            "riasec": 0.2992424242424242,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal in design and visual media. Directly leverages your demonstrated experience with Figma, Adobe Photoshop, Illustrator in projects (Mobile App UI Design System)."
+        }
+      ]
+    },
+    {
+      "profile_name": "B.Sc Nursing -> Healthcare Management",
+      "declared_goals": [
+        "Healthcare Manager",
+        "Hospital Administrator",
+        "Medical and Health Services Manager"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "title": "Health Informatics Specialists",
+          "score": 0.8692,
+          "relation": "hybrid",
+          "relation_label": "Hybrid Pathway",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 2,
+          "title": "Medical and Health Services Managers",
+          "score": 0.8518,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Possible after further study/training",
+          "eligible_now": false
+        },
+        {
+          "rank": 3,
+          "title": "Registered Nurses",
+          "score": 0.8146,
+          "relation": "closely_related",
+          "relation_label": "Closely Related",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 4,
+          "title": "Clinical Nurse Specialists",
+          "score": 0.7651,
+          "relation": "exploratory",
+          "relation_label": "Exploratory Match",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        },
+        {
+          "rank": 5,
+          "title": "Health Information Technologists and Medical Registrars",
+          "score": 0.739,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "eligibility_status": "Eligible now",
+          "eligible_now": true
+        }
+      ],
+      "target_findings": [
+        {
+          "target_title": "Medical and Health Services Managers",
+          "rank": 2,
+          "score": 0.8518,
+          "relation": "exact_target",
+          "relation_label": "Target Career",
+          "breakdown": {
+            "semantic": 0.801239550113678,
+            "goal": 0.95,
+            "interest": 1.0,
+            "skills": 1.0,
+            "riasec": 0.31338028169014087,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Directly matches your target career goal in healthcare and health services management. Directly leverages your demonstrated experience with Clinical Operations, Patient Advocacy, Healthcare Administration in projects (Ward Patient Flow Optimization)."
+        },
+        {
+          "target_title": "Health Informatics Specialists",
+          "rank": 1,
+          "score": 0.8692,
+          "relation": "hybrid",
+          "relation_label": "Hybrid Pathway",
+          "breakdown": {
+            "semantic": 0.9999979138374329,
+            "goal": 0.85,
+            "interest": 0.7,
+            "skills": 1.0,
+            "riasec": 0.29225352112676056,
+            "penalty": 0.0
+          },
+          "why_it_fits": "Matches key focus areas of your target goal (health). Directly leverages your demonstrated experience with Healthcare Administration, Quality Assurance, Healthcare Metrics in projects (Ward Patient Flow Optimization)."
+        }
+      ]
+    }
+  ],
+  "audit_b": {
+    "MCA -> Psychology": {
+      "Exp_A_Full": {
+        "description": "Full Profile",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.8452,
+            "relation": "hybrid",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8524417281150818,
+              "goal": 0.85,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3181818181818181,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Computer Systems Analysts",
+            "score": 0.7573,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9999975562095642,
+              "goal": 0.3,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.2727272727272727,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Clinical Data Managers",
+            "score": 0.7331,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.7747657895088196,
+              "goal": 0.45,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.2689393939393939,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_B_NoEducation": {
+        "description": "NO Education",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.8445,
+            "relation": "closely_related",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.8504313826560974,
+              "goal": 0.85,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3181818181818181,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "School Psychologists",
+            "score": 0.7304,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9999969601631165,
+              "goal": 0.95,
+              "interest": 1.0,
+              "skills": 0.2222,
+              "riasec": 0.34848484848484845,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Clinical and Counseling Psychologists",
+            "score": 0.7241,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9648796916007996,
+              "goal": 0.98,
+              "interest": 1.0,
+              "skills": 0.2222,
+              "riasec": 0.34848484848484845,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_C_NoInterests": {
+        "description": "NO Interests",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.7651,
+            "relation": "hybrid",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.7523212432861328,
+              "goal": 0.85,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.3181818181818181,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Computer Systems Analysts",
+            "score": 0.7373,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9999975562095642,
+              "goal": 0.3,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.2727272727272727,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Mathematicians",
+            "score": 0.6532,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8211436867713928,
+              "goal": 0.85,
+              "interest": 0.5,
+              "skills": 0.4667,
+              "riasec": 0.2916666666666667,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_D_NoGoals": {
+        "description": "NO Career Goals",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Computer Systems Analysts",
+            "score": 0.7973,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9999975562095642,
+              "goal": 0.5,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.2727272727272727,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Health Informatics Specialists",
+            "score": 0.7752,
+            "relation": "hybrid",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8524417281150818,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3181818181818181,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Clinical Data Managers",
+            "score": 0.7431,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.7747657895088196,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.2689393939393939,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_E_SwitchedGoal": {
+        "description": "Switched Goal to 'Chartered Accountant'",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Computer Systems Analysts",
+            "score": 0.7573,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9999975562095642,
+              "goal": 0.3,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.2727272727272727,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Health Informatics Specialists",
+            "score": 0.7352,
+            "relation": "hybrid",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8524417281150818,
+              "goal": 0.3,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3181818181818181,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Financial Risk Specialists",
+            "score": 0.7142,
+            "relation": "closely_related",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7271500825881958,
+              "goal": 0.95,
+              "interest": 0.15,
+              "skills": 0.9111,
+              "riasec": 0.2689393939393939,
+              "penalty": 0.0
+            }
+          }
+        ]
+      }
+    },
+    "B.Com -> Software Development": {
+      "Exp_A_Full": {
+        "description": "Full Profile",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.8245,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7151716351509094,
+              "goal": 0.98,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web Developers",
+            "score": 0.7779,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7310442328453064,
+              "goal": 0.98,
+              "interest": 0.7,
+              "skills": 0.9009,
+              "riasec": 0.30859375,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Computer Systems Analysts",
+            "score": 0.6826,
+            "relation": "closely_related",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.6978023052215576,
+              "goal": 0.95,
+              "interest": 0.95,
+              "skills": 0.4805,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_B_NoEducation": {
+        "description": "NO Education",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.9008,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9330270886421204,
+              "goal": 0.98,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web Developers",
+            "score": 0.8604,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9666121006011963,
+              "goal": 0.98,
+              "interest": 0.7,
+              "skills": 0.9009,
+              "riasec": 0.30859375,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Computer Programmers",
+            "score": 0.7157,
+            "relation": "closely_related",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9939398765563965,
+              "goal": 0.95,
+              "interest": 1.0,
+              "skills": 0.1802,
+              "riasec": 0.328125,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_C_NoInterests": {
+        "description": "NO Interests",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.7577,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.6527119278907776,
+              "goal": 0.98,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web Developers",
+            "score": 0.7455,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.6954543590545654,
+              "goal": 0.98,
+              "interest": 0.5,
+              "skills": 0.9009,
+              "riasec": 0.30859375,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Actuaries",
+            "score": 0.6337,
+            "relation": "closely_related",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8043230175971985,
+              "goal": 0.75,
+              "interest": 0.5,
+              "skills": 0.4805,
+              "riasec": 0.3203125,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_D_NoGoals": {
+        "description": "NO Career Goals",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.7285,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7151716351509094,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web Developers",
+            "score": 0.6819,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7310442328453064,
+              "goal": 0.5,
+              "interest": 0.7,
+              "skills": 0.9009,
+              "riasec": 0.30859375,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Accountants and Auditors",
+            "score": 0.6084,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.85193932056427,
+              "goal": 0.5,
+              "interest": 0.15,
+              "skills": 0.6607,
+              "riasec": 0.30078125,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_E_SwitchedGoal": {
+        "description": "Switched Goal to 'Mechanical Engineer'",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.7185,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7151716351509094,
+              "goal": 0.45,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.33203125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Computer Programmers",
+            "score": 0.6674,
+            "relation": "closely_related",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8385919332504272,
+              "goal": 0.98,
+              "interest": 1.0,
+              "skills": 0.1802,
+              "riasec": 0.328125,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Web Developers",
+            "score": 0.6419,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7310442328453064,
+              "goal": 0.3,
+              "interest": 0.7,
+              "skills": 0.9009,
+              "riasec": 0.30859375,
+              "penalty": 0.0
+            }
+          }
+        ]
+      }
+    },
+    "Mechanical Diploma -> Web Development": {
+      "Exp_A_Full": {
+        "description": "Full Profile",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Web and Digital Interface Designers",
+            "score": 0.8503,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9338658452033997,
+              "goal": 0.75,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.28461538461538466,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Software Developers",
+            "score": 0.848,
+            "relation": "exact_target",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.773740828037262,
+              "goal": 0.98,
+              "interest": 1.0,
+              "skills": 1.0,
+              "riasec": 0.31153846153846154,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Web Developers",
+            "score": 0.8306,
+            "relation": "exact_target",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8176021575927734,
+              "goal": 0.98,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.2846153846153846,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_B_NoEducation": {
+        "description": "NO Education",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Software Developers",
+            "score": 0.8668,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.8276242017745972,
+              "goal": 0.98,
+              "interest": 1.0,
+              "skills": 1.0,
+              "riasec": 0.31153846153846154,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web and Digital Interface Designers",
+            "score": 0.865,
+            "relation": "closely_related",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9758334159851074,
+              "goal": 0.75,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.28461538461538466,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Web Developers",
+            "score": 0.8564,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.8911787867546082,
+              "goal": 0.98,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.2846153846153846,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_C_NoInterests": {
+        "description": "NO Interests",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Web Developers",
+            "score": 0.804,
+            "relation": "exact_target",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.79878169298172,
+              "goal": 0.98,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.2846153846153846,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Web and Digital Interface Designers",
+            "score": 0.8017,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9236234426498413,
+              "goal": 0.75,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.28461538461538466,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Software Developers",
+            "score": 0.7846,
+            "relation": "exact_target",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.7354474663734436,
+              "goal": 0.98,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.31153846153846154,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_D_NoGoals": {
+        "description": "NO Career Goals",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Automotive Engineers",
+            "score": 0.7897,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8914936780929565,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3269230769230769,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Mechanical Engineers",
+            "score": 0.7886,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8881813883781433,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3269230769230769,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Web and Digital Interface Designers",
+            "score": 0.7627,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9338658452033997,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 0.8497,
+              "riasec": 0.28461538461538466,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_E_SwitchedGoal": {
+        "description": "Switched Goal to 'Clinical and Counseling Psychologists'",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Automotive Engineers",
+            "score": 0.7497,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8914936780929565,
+              "goal": 0.3,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3269230769230769,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Mechanical Engineers",
+            "score": 0.7486,
+            "relation": "exploratory",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.8881813883781433,
+              "goal": 0.3,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.3269230769230769,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Automotive Engineering Technicians",
+            "score": 0.7243,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8454696536064148,
+              "goal": 0.85,
+              "interest": 0.95,
+              "skills": 0.5229,
+              "riasec": 0.3269230769230769,
+              "penalty": 0.0
+            }
+          }
+        ]
+      }
+    },
+    "B.Sc Nursing -> Healthcare Management": {
+      "Exp_A_Full": {
+        "description": "Full Profile",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.8692,
+            "relation": "hybrid",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.9999979138374329,
+              "goal": 0.85,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.29225352112676056,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Medical and Health Services Managers",
+            "score": 0.8518,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.801239550113678,
+              "goal": 0.95,
+              "interest": 1.0,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Registered Nurses",
+            "score": 0.8146,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8806160092353821,
+              "goal": 0.65,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_B_NoEducation": {
+        "description": "NO Education",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Medical and Health Services Managers",
+            "score": 0.9213,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9999975562095642,
+              "goal": 0.95,
+              "interest": 1.0,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Health Informatics Specialists",
+            "score": 0.8577,
+            "relation": "closely_related",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.9669339060783386,
+              "goal": 0.85,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.29225352112676056,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Health Information Technologists and Medical Registrars",
+            "score": 0.8213,
+            "relation": "exact_target",
+            "status": "Requirements to verify",
+            "breakdown": {
+              "semantic": 0.8601039052009583,
+              "goal": 0.85,
+              "interest": 0.95,
+              "skills": 0.9028,
+              "riasec": 0.29577464788732394,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_C_NoInterests": {
+        "description": "NO Interests",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.8492,
+            "relation": "hybrid",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.9999976754188538,
+              "goal": 0.85,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.29225352112676056,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Registered Nurses",
+            "score": 0.7906,
+            "relation": "closely_related",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.9408257603645325,
+              "goal": 0.65,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Medical and Health Services Managers",
+            "score": 0.7865,
+            "relation": "exact_target",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.7577012181282043,
+              "goal": 0.95,
+              "interest": 0.5,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_D_NoGoals": {
+        "description": "NO Career Goals",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.7992,
+            "relation": "hybrid",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.9999979138374329,
+              "goal": 0.5,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.29225352112676056,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Registered Nurses",
+            "score": 0.7846,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8806160092353821,
+              "goal": 0.5,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Clinical Nurse Specialists",
+            "score": 0.7751,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8403163552284241,
+              "goal": 0.5,
+              "interest": 1.0,
+              "skills": 1.0,
+              "riasec": 0.3098591549295775,
+              "penalty": 0.0
+            }
+          }
+        ]
+      },
+      "Exp_E_SwitchedGoal": {
+        "description": "Switched Goal to 'Software Developer'",
+        "top3": [
+          {
+            "rank": 1,
+            "title": "Health Informatics Specialists",
+            "score": 0.8492,
+            "relation": "hybrid",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.9999979138374329,
+              "goal": 0.75,
+              "interest": 0.7,
+              "skills": 1.0,
+              "riasec": 0.29225352112676056,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 2,
+            "title": "Computer Systems Analysts",
+            "score": 0.7777,
+            "relation": "hybrid",
+            "status": "Possible after further study/training",
+            "breakdown": {
+              "semantic": 0.6189482808113098,
+              "goal": 0.95,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.2605633802816901,
+              "penalty": 0.0
+            }
+          },
+          {
+            "rank": 3,
+            "title": "Registered Nurses",
+            "score": 0.7746,
+            "relation": "exploratory",
+            "status": "Eligible now",
+            "breakdown": {
+              "semantic": 0.8806160092353821,
+              "goal": 0.45,
+              "interest": 0.95,
+              "skills": 1.0,
+              "riasec": 0.31338028169014087,
+              "penalty": 0.0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "audit_c": [
+    {
+      "case_id": "C1_full_web_stack_with_projects",
+      "student_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "has_projects": true,
+      "target_web_eval": {
+        "score": 1.0,
+        "matched_skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "matched_projects": [
+          "Equipment Inventory Dashboard"
+        ],
+        "reason": "Leverages your practical experience with HTML, CSS, JavaScript in projects (Equipment Inventory Dashboard)"
+      },
+      "engineering_eval": {
+        "score": 0.0,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "Opportunity to expand into this occupational skill set"
+      }
+    },
+    {
+      "case_id": "C2_unrelated_legacy_skills_only",
+      "student_skills": [
+        "AutoCAD",
+        "SolidWorks",
+        "CATIA"
+      ],
+      "has_projects": false,
+      "target_web_eval": {
+        "score": 0.0,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "Opportunity to expand into this occupational skill set"
+      },
+      "engineering_eval": {
+        "score": 1.0,
+        "matched_skills": [
+          "AutoCAD",
+          "SolidWorks"
+        ],
+        "matched_projects": [],
+        "reason": "Matches your verified technical skills in AutoCAD, SolidWorks"
+      }
+    },
+    {
+      "case_id": "C3_zero_skills_and_zero_projects",
+      "student_skills": [],
+      "has_projects": false,
+      "target_web_eval": {
+        "score": 0.5,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "General profile match"
+      },
+      "engineering_eval": {
+        "score": 0.5,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "General profile match"
+      }
+    },
+    {
+      "case_id": "C4_exactly_one_relevant_skill",
+      "student_skills": [
+        "HTML"
+      ],
+      "has_projects": false,
+      "target_web_eval": {
+        "score": 0.5,
+        "matched_skills": [
+          "HTML"
+        ],
+        "matched_projects": [],
+        "reason": "Matches your verified technical skills in HTML"
+      },
+      "engineering_eval": {
+        "score": 0.0,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "Opportunity to expand into this occupational skill set"
+      }
+    },
+    {
+      "case_id": "C5_relevant_skills_no_projects",
+      "student_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "has_projects": false,
+      "target_web_eval": {
+        "score": 1.0,
+        "matched_skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "matched_projects": [],
+        "reason": "Matches your verified technical skills in HTML, CSS, JavaScript"
+      },
+      "engineering_eval": {
+        "score": 0.0,
+        "matched_skills": [],
+        "matched_projects": [],
+        "reason": "Opportunity to expand into this occupational skill set"
+      }
+    },
+    {
+      "case_id": "C6_one_relevant_skill_plus_legacy_skills",
+      "student_skills": [
+        "HTML",
+        "AutoCAD",
+        "CAD"
+      ],
+      "has_projects": false,
+      "target_web_eval": {
+        "score": 0.5,
+        "matched_skills": [
+          "HTML"
+        ],
+        "matched_projects": [],
+        "reason": "Matches your verified technical skills in HTML"
+      },
+      "engineering_eval": {
+        "score": 1.0,
+        "matched_skills": [
+          "AutoCAD",
+          "CAD"
+        ],
+        "matched_projects": [],
+        "reason": "Matches your verified technical skills in AutoCAD, CAD"
+      }
+    }
+  ],
+  "audit_e": [
+    {
+      "career_title": "Lawyers",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Lawyers is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Complete targeted professional certifications and build practical project proof-of-work in Lawyers."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "General Internal Medicine Physicians",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into General Internal Medicine Physicians is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Complete targeted professional certifications and build practical project proof-of-work in General Internal Medicine Physicians."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Accountants and Auditors",
+      "bcom_evaluation": {
+        "eligible_now": null,
+        "is_eligible": true,
+        "eligibility_type": "direct_eligible",
+        "mandatory_licensing": false,
+        "reason": "Your qualification Bachelor of Commerce (B.Com) is explicitly recognized as a preferred educational pathway for Accountants and Auditors.",
+        "bridge_steps": []
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Registered Nurses",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Registered Nurses is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Complete targeted professional certifications and build practical project proof-of-work in Registered Nurses."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Dentists, General",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Dentists, General is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Complete targeted professional certifications and build practical project proof-of-work in Dentists, General."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Software Developers",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Software Developers is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Master core programming concepts in Python or Java, including Object-Oriented Programming (OOP) and Data Structures & Algorithms (DSA).",
+          "Build and deploy full-stack applications (e.g. accounting/fintech portal using React + Node.js/PostgreSQL) with code hosted on GitHub."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Data Scientists",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Data Scientists is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Master SQL database querying, advanced Excel modeling, and Python/R for financial data analytics.",
+          "Build predictive models on business and accounting datasets (e.g. cash flow forecasting, fraud detection) using Pandas and Scikit-Learn."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    },
+    {
+      "career_title": "Graphic Designers",
+      "bcom_evaluation": {
+        "eligible_now": false,
+        "is_eligible": true,
+        "eligibility_type": "alternative_pathway",
+        "mandatory_licensing": false,
+        "reason": "Your degree (Bachelor of Commerce (B.Com)) provides transferable skills. Transitioning into Graphic Designers is achievable through targeted skill building, certifications, and practical portfolio projects.",
+        "bridge_steps": [
+          "Complete targeted professional certifications and build practical project proof-of-work in Graphic Designers."
+        ]
+      },
+      "no_edu_evaluation": {
+        "eligible_now": null,
+        "eligibility_type": "clarification_needed"
+      }
+    }
+  ],
+  "audit_f": {
+    "Technology & Computer Science": {
+      "count": 34,
+      "sample_careers": [
+        "Computer Systems Analysts",
+        "Health Informatics Specialists",
+        "Information Security Analysts"
+      ],
+      "careers_with_software_tools": 32,
+      "careers_with_domain_competencies": 11
+    },
+    "Data & AI": {
+      "count": 4,
+      "sample_careers": [
+        "Statisticians",
+        "Biostatisticians",
+        "Data Scientists"
+      ],
+      "careers_with_software_tools": 4,
+      "careers_with_domain_competencies": 4
+    },
+    "Healthcare & Medical": {
+      "count": 116,
+      "sample_careers": [
+        "Chiropractors",
+        "Dentists, General",
+        "Oral and Maxillofacial Surgeons"
+      ],
+      "careers_with_software_tools": 108,
+      "careers_with_domain_competencies": 10
+    },
+    "Biological & Life Sciences": {
+      "count": 0,
+      "sample_careers": [],
+      "careers_with_software_tools": 0,
+      "careers_with_domain_competencies": 0
+    },
+    "Finance & Accounting": {
+      "count": 109,
+      "sample_careers": [
+        "Chief Executives",
+        "Chief Sustainability Officers",
+        "General and Operations Managers"
+      ],
+      "careers_with_software_tools": 104,
+      "careers_with_domain_competencies": 9
+    },
+    "Arts & Humanities": {
+      "count": 45,
+      "sample_careers": [
+        "Art Directors",
+        "Craft Artists",
+        "Fine Artists, Including Painters, Sculptors, and Illustrators"
+      ],
+      "careers_with_software_tools": 40,
+      "careers_with_domain_competencies": 3
+    },
+    "Education & Teaching": {
+      "count": 68,
+      "sample_careers": [
+        "Business Teachers, Postsecondary",
+        "Computer Science Teachers, Postsecondary",
+        "Mathematical Science Teachers, Postsecondary"
+      ],
+      "careers_with_software_tools": 62,
+      "careers_with_domain_competencies": 0
+    },
+    "Legal & Public Policy": {
+      "count": 0,
+      "sample_careers": [],
+      "careers_with_software_tools": 0,
+      "careers_with_domain_competencies": 0
+    },
+    "Agriculture & Environment": {
+      "count": 14,
+      "sample_careers": [
+        "First-Line Supervisors of Farming, Fishing, and Forestry Workers",
+        "Agricultural Inspectors",
+        "Animal Breeders"
+      ],
+      "careers_with_software_tools": 12,
+      "careers_with_domain_competencies": 0
+    },
+    "Engineering & Architecture": {
+      "count": 59,
+      "sample_careers": [
+        "Architects, Except Landscape and Naval",
+        "Landscape Architects",
+        "Cartographers and Photogrammetrists"
+      ],
+      "careers_with_software_tools": 56,
+      "careers_with_domain_competencies": 7
+    },
+    "Design & Creative Arts": {
+      "count": 0,
+      "sample_careers": [],
+      "careers_with_software_tools": 0,
+      "careers_with_domain_competencies": 0
+    },
+    "Marketing & Communications": {
+      "count": 0,
+      "sample_careers": [],
+      "careers_with_software_tools": 0,
+      "careers_with_domain_competencies": 0
+    },
+    "Hospitality & Tourism": {
+      "count": 18,
+      "sample_careers": [
+        "Chefs and Head Cooks",
+        "First-Line Supervisors of Food Preparation and Serving Workers",
+        "Cooks, Fast Food"
+      ],
+      "careers_with_software_tools": 16,
+      "careers_with_domain_competencies": 0
+    },
+    "Social & Public Services": {
+      "count": 18,
+      "sample_careers": [
+        "Substance Abuse and Behavioral Disorder Counselors",
+        "Educational, Guidance, and Career Counselors and Advisors",
+        "Marriage and Family Therapists"
+      ],
+      "careers_with_software_tools": 14,
+      "careers_with_domain_competencies": 0
+    }
+  }
+}

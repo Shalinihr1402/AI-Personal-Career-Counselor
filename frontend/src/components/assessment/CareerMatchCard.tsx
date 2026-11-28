@@ -84,6 +84,83 @@ export const CareerMatchCard: React.FC<CareerMatchCardProps> = ({
     }
   };
 
+  const eligibleNowVal =
+    career.eligibility?.eligible_now !== undefined
+      ? career.eligibility.eligible_now
+      : career.eligible_now;
+
+  const eligStatus =
+    eligibleNowVal === true
+      ? 'Eligible now'
+      : eligibleNowVal === false
+      ? 'Possible after further study/training'
+      : career.eligibility?.status ||
+        career.eligibility_status ||
+        'Requirements to verify';
+
+  const getEligibilityBadgeProps = (status: string) => {
+    switch (status.toLowerCase()) {
+      case 'eligible now':
+        return {
+          bg: 'bg-emerald-50',
+          text: 'text-emerald-800',
+          border: 'border-emerald-300',
+          icon: <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />,
+        };
+      case 'possible after further study/training':
+        return {
+          bg: 'bg-amber-50',
+          text: 'text-amber-800',
+          border: 'border-amber-300',
+          icon: <GraduationCap className="w-3.5 h-3.5 text-amber-600 shrink-0" />,
+        };
+      case 'requirements to verify':
+      default:
+        return {
+          bg: 'bg-slate-50',
+          text: 'text-slate-700',
+          border: 'border-slate-300',
+          icon: <AlertTriangle className="w-3.5 h-3.5 text-slate-500 shrink-0" />,
+        };
+    }
+  };
+  const eligBadge = getEligibilityBadgeProps(eligStatus);
+
+  const getRelationBadgeProps = (rel?: string, label?: string) => {
+    switch (rel?.toLowerCase()) {
+      case 'exact_target':
+        return {
+          bg: 'bg-emerald-100/70',
+          text: 'text-emerald-900',
+          border: 'border-emerald-300',
+          label: label || 'Target Career',
+        };
+      case 'closely_related':
+        return {
+          bg: 'bg-teal-50',
+          text: 'text-teal-800',
+          border: 'border-teal-200',
+          label: label || 'Closely Related',
+        };
+      case 'hybrid':
+        return {
+          bg: 'bg-indigo-50',
+          text: 'text-indigo-800',
+          border: 'border-indigo-200',
+          label: label || 'Hybrid Pathway',
+        };
+      case 'exploratory':
+      default:
+        return {
+          bg: 'bg-slate-100',
+          text: 'text-slate-700',
+          border: 'border-slate-200',
+          label: label || 'Exploratory Match',
+        };
+    }
+  };
+  const relBadge = getRelationBadgeProps(career.career_relation, career.career_relation_label);
+
   // SPOTLIGHT FEATURED LAYOUT FOR TOP #1 RECOMMENDATION
   if (isTopMatch) {
     return (
@@ -160,6 +237,22 @@ export const CareerMatchCard: React.FC<CareerMatchCardProps> = ({
                       {career.readiness} Readiness
                     </span>
                   )}
+                  {career.career_relation && (
+                    <span
+                      className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-md border ${relBadge.bg} ${relBadge.text} ${relBadge.border}`}
+                      title="Career relationship to your declared goals and background"
+                    >
+                      <span>{relBadge.label}</span>
+                    </span>
+                  )}
+                  {/* Academic Pathway Eligibility Badge */}
+                  <span
+                    className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-md border ${eligBadge.bg} ${eligBadge.text} ${eligBadge.border}`}
+                    title="Academic pathway and statutory qualification evaluation"
+                  >
+                    {eligBadge.icon}
+                    <span>{eligStatus}</span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -171,6 +264,48 @@ export const CareerMatchCard: React.FC<CareerMatchCardProps> = ({
                 Why It Fits You
               </span>
               <p>{career.why_it_fits}</p>
+            </div>
+
+            {/* Academic Pathway & Entry Eligibility Box */}
+            <div
+              className={`p-4 rounded-xl border leading-relaxed text-sm ${
+                eligStatus.toLowerCase() === 'eligible now'
+                  ? 'bg-emerald-50/50 border-emerald-200 text-emerald-950'
+                  : eligStatus.toLowerCase() === 'possible after further study/training'
+                  ? 'bg-amber-50/50 border-amber-200 text-amber-950'
+                  : 'bg-slate-50 border-slate-200 text-slate-900'
+              }`}
+            >
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <span className="font-extrabold text-xs uppercase tracking-wider flex items-center gap-1.5">
+                  <GraduationCap className="w-4 h-4 text-[#168C89]" />
+                  Academic Pathway & Entry Eligibility
+                </span>
+                <span className={`text-[11px] font-bold px-2 py-0.5 rounded border ${eligBadge.bg} ${eligBadge.text} ${eligBadge.border}`}>
+                  {eligStatus}
+                </span>
+              </div>
+              <p className="text-xs text-slate-700 leading-relaxed">
+                {career.eligibility?.explanation ||
+                  career.eligibility_explanation ||
+                  'Educational background evaluated against standard entry benchmarks.'}
+              </p>
+              {((career.eligibility?.recommended_bridge_steps && career.eligibility.recommended_bridge_steps.length > 0) ||
+                (career.recommended_bridge_steps && career.recommended_bridge_steps.length > 0)) && (
+                <div className="mt-2.5 pt-2 border-t border-slate-200/80">
+                  <span className="text-[11px] font-bold text-[#142B4A] block mb-1">
+                    Recommended Bridge Steps:
+                  </span>
+                  <ul className="space-y-1">
+                    {(career.eligibility?.recommended_bridge_steps || career.recommended_bridge_steps || []).map((step, idx) => (
+                      <li key={idx} className="text-xs text-slate-700 flex items-start gap-1.5">
+                        <span className="text-[#168C89] font-bold">•</span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
 
             {/* Typical Day-to-Day */}
@@ -350,6 +485,22 @@ export const CareerMatchCard: React.FC<CareerMatchCardProps> = ({
               {career.readiness}
             </span>
           )}
+          {career.career_relation && (
+            <span
+              className={`inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-md border ${relBadge.bg} ${relBadge.text} ${relBadge.border}`}
+              title="Career relationship to your declared goals and background"
+            >
+              <span>{relBadge.label}</span>
+            </span>
+          )}
+          {/* Academic Pathway Eligibility Badge */}
+          <span
+            className={`inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-md border ${eligBadge.bg} ${eligBadge.text} ${eligBadge.border}`}
+            title="Academic pathway and statutory qualification evaluation"
+          >
+            {eligBadge.icon}
+            <span>{eligStatus}</span>
+          </span>
         </div>
 
         {/* Why it fits narrative */}
@@ -358,6 +509,48 @@ export const CareerMatchCard: React.FC<CareerMatchCardProps> = ({
             Why It Fits You:
           </span>
           <p className="line-clamp-3 text-[#64748B]">{career.why_it_fits}</p>
+        </div>
+
+        {/* Academic Pathway & Entry Eligibility Box */}
+        <div
+          className={`mb-3 p-3 rounded-xl border leading-relaxed text-xs ${
+            eligStatus.toLowerCase() === 'eligible now'
+              ? 'bg-emerald-50/50 border-emerald-200 text-emerald-950'
+              : eligStatus.toLowerCase() === 'possible after further study/training'
+              ? 'bg-amber-50/50 border-amber-200 text-amber-950'
+              : 'bg-slate-50 border-slate-200 text-slate-900'
+          }`}
+        >
+          <div className="flex items-center justify-between gap-1.5 mb-1">
+            <span className="font-bold text-[11px] uppercase tracking-wider flex items-center gap-1 text-[#142B4A]">
+              <GraduationCap className="w-3.5 h-3.5 text-[#168C89]" />
+              Academic Pathway & Eligibility
+            </span>
+            <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded border ${eligBadge.bg} ${eligBadge.text} ${eligBadge.border}`}>
+              {eligStatus}
+            </span>
+          </div>
+          <p className="text-[11px] text-slate-700 leading-relaxed">
+            {career.eligibility?.explanation ||
+              career.eligibility_explanation ||
+              'Standard academic pathway evaluation.'}
+          </p>
+          {((career.eligibility?.recommended_bridge_steps && career.eligibility.recommended_bridge_steps.length > 0) ||
+            (career.recommended_bridge_steps && career.recommended_bridge_steps.length > 0)) && (
+            <div className="mt-2 pt-1.5 border-t border-slate-200/80">
+              <span className="text-[10px] font-bold text-[#142B4A] block mb-0.5">
+                Recommended Bridge Steps:
+              </span>
+              <ul className="space-y-0.5">
+                {(career.eligibility?.recommended_bridge_steps || career.recommended_bridge_steps || []).slice(0, 2).map((step, idx) => (
+                  <li key={idx} className="text-[11px] text-slate-700 flex items-start gap-1">
+                    <span className="text-[#168C89] font-bold">•</span>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
 
         {/* Typical Day-to-Day */}

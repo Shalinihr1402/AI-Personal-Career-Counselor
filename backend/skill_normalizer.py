@@ -16,11 +16,26 @@ import re
 from typing import Any, List, Set, Dict
 
 
-SHORT_LANGUAGE_ALIASES: Dict[str, Set[str]] = {
+SHORT_TOKEN_ALIASES: Dict[str, Set[str]] = {
     "c": {"c", "clanguage", "cprogramming", "cprogramminglanguage", "ansic"},
     "r": {"r", "rlanguage", "rprogramming", "rprogramminglanguage", "rstudio", "rstudioprogramming"},
     "go": {"go", "golang", "goprogramming", "golanguage"},
+    "css": {"css", "css3", "cascadingstylesheets", "cascadingstylesheetscss"},
+    "html": {"html", "html5", "hypertextmarkuplanguage", "hypertextmarkuplanguagehtml"},
+    "js": {"js", "javascript", "ecmascript"},
+    "ts": {"ts", "typescript"},
+    "sql": {"sql", "structuredquerylanguage", "plsql", "tsql"},
+    "cad": {"cad", "computeraideddesign", "computeraideddesigncadsoftware", "autocad"},
+    "seo": {"seo", "searchengineoptimization"},
+    "ui": {"ui", "userinterface", "userinterfacedesign"},
+    "ux": {"ux", "userexperience", "userexperiencedesign"},
+    "ehr": {"ehr", "emr", "electronicmedicalrecords", "electronichealthrecords", "eclinicalworksehrsoftware"},
+    "qa": {"qa", "qualityassurance", "qualitycontrol", "qualitycontrolanalysis"},
+    "aws": {"aws", "amazonwebservices", "amazonwebservicesssoftware", "amazonwebservicesawssoftware"},
+    "gis": {"gis", "geographicinformationsystem", "geographicinformationsystemgis"},
+    "pcr": {"pcr", "polymerasechainreaction"},
 }
+SHORT_LANGUAGE_ALIASES = SHORT_TOKEN_ALIASES
 
 
 def clean_skill_token(s: Any) -> str:
@@ -32,8 +47,8 @@ def is_skill_match(skill_a: Any, skill_b: Any) -> bool:
     """
     Robust skill token matching that:
     1. Recognizes exact token matches (e.g. 'c' == 'c', 'r' == 'r', 'python' == 'python').
-    2. Recognizes legitimate programming language aliases (e.g. 'C' matches 'C Programming', 'R' matches 'R Language').
-    3. Prevents substring false positives for short tokens (< 4 chars):
+    2. Recognizes legitimate programming and domain aliases (e.g. 'C' matches 'C Programming', 'CSS' matches 'Cascading style sheets CSS').
+    3. Prevents substring false positives for short tokens (< 4 chars) unless mapped in verified aliases:
        'opencv' will NEVER match 'C', 'scikit-learn' will NEVER match 'R'.
     4. Supports substring/containment only when BOTH tokens have length >= 4.
     """
@@ -43,7 +58,7 @@ def is_skill_match(skill_a: Any, skill_b: Any) -> bool:
         return False
     if norm_a == norm_b:
         return True
-    for lang, aliases in SHORT_LANGUAGE_ALIASES.items():
+    for lang, aliases in SHORT_TOKEN_ALIASES.items():
         if norm_a in aliases and norm_b in aliases:
             return True
     if len(norm_a) < 4 or len(norm_b) < 4:

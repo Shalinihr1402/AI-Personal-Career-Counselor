@@ -235,9 +235,19 @@ class EligibilityResult:
     prerequisites_met: bool = True
     missing_prerequisites: List[str] = field(default_factory=list)
     recommended_bridge_steps: List[str] = field(default_factory=list)
+    eligible_now: Optional[bool] = None     # True = 'Eligible now', False = 'Possible after study', None = 'Requirements to verify'
 
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        d = asdict(self)
+        if self.eligible_now is not None:
+            d["eligible_now"] = self.eligible_now
+        elif self.eligibility_type in ["direct_eligible", "preferred_pathway"]:
+            d["eligible_now"] = True
+        elif self.eligibility_type in ["alternative_pathway", "prerequisite_required", "restricted_ineligible"]:
+            d["eligible_now"] = False
+        else:
+            d["eligible_now"] = None
+        return d
 
 
 # ============================================================================
@@ -3246,9 +3256,11 @@ class CareerKnowledgeBase:
 
         # 10. General skill-first fallback
         is_direct = (classified.domain == career.domain)
+        bridge_steps = self._get_concrete_bridge_steps(classified, career)
         return EligibilityResult(
             is_eligible=True,
             eligibility_type="direct_eligible" if is_direct else "alternative_pathway",
+            eligible_now=True if is_direct else False,
             reason=(
                 f"You have the educational foundation for {career.canonical_title}. "
                 "Entry in this field is driven by demonstrated technical competence, practical projects, and skills."
@@ -3256,7 +3268,83 @@ class CareerKnowledgeBase:
                 f"Your degree ({classified.qualification_name}) provides transferable skills. "
                 f"Transitioning into {career.canonical_title} is achievable through targeted skill building, certifications, and practical portfolio projects."
             ),
+            recommended_bridge_steps=bridge_steps,
         )
+
+    def _get_concrete_bridge_steps(
+        self, classified: ClassifiedEducation, career: CareerKnowledgeRecord
+    ) -> List[str]:
+        """Provides concrete, actionable, and non-generic transition steps for cross-domain learners."""
+        steps = []
+        qual = (classified.qualification or "").lower()
+        dom = (classified.domain or "").lower()
+        c_title = (career.canonical_title or "").lower()
+        c_slug = (career.slug or "").lower()
+        c_dom = (career.domain or "").lower()
+
+        # 1. Commerce (B.Com / M.Com) -> Software / Web / Data
+        if qual in ["bcom", "mcom"] or dom == AcademicDomain.COMMERCE_FINANCE.value.lower():
+            if any(term in c_title or term in c_slug for term in ["software", "developer", "web", "programmer"]):
+                steps.extend([
+                    "Master core programming concepts in Python or Java, including Object-Oriented Programming (OOP) and Data Structures & Algorithms (DSA).",
+                    "Build and deploy full-stack applications (e.g. accounting/fintech portal using React + Node.js/PostgreSQL) with code hosted on GitHub.",
+                    "Pursue formal conversion credentials if required by enterprise employers (e.g., 2-Year MCA for graduates, or CDAC PG-DAC postgrad diploma).",
+                ])
+            elif any(term in c_title or term in c_slug for term in ["data", "analytics", "analyst"]):
+                steps.extend([
+                    "Master SQL database querying, advanced Excel modeling, and Python/R for financial data analytics.",
+                    "Build predictive models on business and accounting datasets (e.g. cash flow forecasting, fraud detection) using Pandas and Scikit-Learn.",
+                    "Earn recognized industry data credentials (e.g. Microsoft Power BI Data Analyst Associate or Tableau Desktop Specialist).",
+                ])
+
+        # 2. Humanities / English (B.A. / M.A.) -> Digital Marketing / Content / Strategy
+        elif qual in ["ba", "ma"] or dom == AcademicDomain.ARTS_HUMANITIES.value.lower():
+            if any(term in c_title or term in c_slug for term in ["marketing", "market research", "content", "social media", "public relations"]):
+                steps.extend([
+                    "Complete industry-standard certifications: Google Analytics 4 (GA4) Certification and HubSpot Content Marketing / Inbound Certification.",
+                    "Develop practical digital marketing skills: SEO keyword research (Ahrefs/SEMrush), Meta Ads Manager, and CMS platforms (WordPress/Webflow).",
+                    "Build a public portfolio showcasing live content campaigns, audited SEO performance case studies, and brand growth metrics.",
+                ])
+
+        # 3. Biology / Life Sciences (B.Sc) -> Data Science / Bioinformatics
+        elif qual in ["bsc", "msc"] and any(term in (classified.specialization or "").lower() for term in ["bio", "zoolog", "botan", "life", "micro"]):
+            if any(term in c_title or term in c_slug for term in ["data", "bioinformatics", "analyst", "informatics", "statistician"]):
+                steps.extend([
+                    "Master the Python data science ecosystem: NumPy, Pandas, Scikit-Learn, and SQL for relational data analysis.",
+                    "Complete computational biology projects on public datasets (e.g. NCBI GenBank sequence clustering, Kaggle healthcare datasets, or Bioconductor packages).",
+                    "Target specialized graduate pathways: M.Sc in Bioinformatics, M.Sc in Data Science, or PG Diploma in Health Informatics.",
+                ])
+
+        # 4. Polytechnic Diploma (Mechanical) -> Web / Software Development
+        elif classified.level == EducationLevel.POLYTECHNIC_DIPLOMA.value and "mech" in (classified.specialization or "").lower():
+            if any(term in c_title or term in c_slug for term in ["web", "software", "frontend", "developer"]):
+                steps.extend([
+                    "Master modern web fundamentals: semantic HTML5, modern CSS3 (Tailwind CSS/Grid), and modern JavaScript (ES6+ async/await).",
+                    "Develop and deploy 2-3 production-grade responsive web applications using React, Node.js, and REST APIs to a live portfolio (Vercel/GitHub).",
+                    "Explore state lateral entry schemes (LEET / DCET) into 2nd year B.Tech/B.E in Computer Science, or apply for junior frontend developer roles via portfolio demonstration.",
+                ])
+
+        # 5. Nursing / Clinical Background -> Healthcare Management / Hospital Administration
+        elif qual in ["bsc_nursing", "msc_nursing", "gnm", "bpt", "bpharm"] or "nurs" in (classified.specialization or "").lower():
+            if any(term in c_title or term in c_slug for term in ["manager", "administrator", "informatics", "management", "health services"]):
+                steps.extend([
+                    "Gain grounding in healthcare administration, hospital operations, and healthcare accreditation standards (e.g. NABH/JCI guidelines).",
+                    "Master electronic medical records (EMR/EHR) software platforms and health data analytics tools (e.g. Epic, Cerner, Microsoft Power BI).",
+                    "Consider formal management credentials such as a Master of Hospital Administration (MHA) or Post Graduate Diploma in Healthcare Management (PGDHM).",
+                ])
+
+        # 6. Computer Applications (BCA/MCA) -> Design / UI / UX
+        elif qual in ["bca", "mca"] and any(term in c_title or term in c_slug for term in ["graphic", "designer", "ui", "ux", "visual"]):
+            steps.extend([
+                "Master industry design tools: Figma (auto-layout, components, variants, design systems) and Adobe Creative Suite (Photoshop/Illustrator).",
+                "Learn user-centered design methodologies: wireframing, heuristic evaluation, user persona creation, and usability testing.",
+                "Build an interactive design portfolio on Behance or Dribbble showcasing complete mobile app and web UI/UX case studies.",
+            ])
+
+        if not steps and c_dom != dom:
+            steps.append(f"Complete targeted professional certifications and build practical project proof-of-work in {career.canonical_title}.")
+
+        return steps
 
     def export_dataset_json(self, filepath: Optional[str] = None) -> int:
         """Exports the complete unified career knowledge base into structured JSON format."""

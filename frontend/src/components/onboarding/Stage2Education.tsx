@@ -88,9 +88,14 @@ export const Stage2Education: React.FC<Stage2EducationProps> = ({ data, onChange
     }
 
     onChange({
-      education_details: updated,
+      education_details: {
+        ...updated,
+        education_stage: data.educationStage,
+        completion_year: updated.graduation_year || yearDisplay,
+      },
       college: updated.institution !== undefined ? (updated.institution || '') : data.college,
       course: updated.degree || data.course,
+      streamOrBranch: updated.specialization || updated.school_stream || data.streamOrBranch,
       year: yearDisplay || data.year,
     });
   };

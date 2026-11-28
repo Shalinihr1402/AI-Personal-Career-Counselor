@@ -460,6 +460,7 @@ def get_career_by_slug(slug: str) -> dict | None:
             "job_zone": occ.get("job_zone", 4),
             "summary": occ.get("description", ""),
             "description": occ.get("description", ""),
+            "alternate_titles": occ.get("alternate_titles", []),
             "education": occ.get("education", "Bachelor's Degree"),
             "skills": skills,
             "software_tools": occ.get("software_tools", []),
@@ -583,5 +584,281 @@ def get_similar_careers(slug: str, limit: int = 4) -> list[dict]:
         item.pop("score", None)
         results.append(item)
     return results
+
+
+# ============================================================================
+# SEARCH & QUERY ENGINE FOR CAREER EXPLORER
+# ============================================================================
+
+QUERY_SYNONYMS = {
+    "acting": ["actor", "actors", "acting", "actress", "performer"],
+    "actor": ["actor", "actors", "acting", "actress"],
+    "actors": ["actor", "actors", "acting", "actress"],
+    "biology": ["biologist", "biologists", "biological", "biology", "microbiologist"],
+    "biologist": ["biologist", "biologists", "biological", "biology"],
+    "biologists": ["biologist", "biologists", "biological", "biology"],
+    "psychology": ["psychologist", "psychologists", "psychological", "psychology"],
+    "psychologist": ["psychologist", "psychologists", "psychological", "psychology"],
+    "psychologists": ["psychologist", "psychologists", "psychological", "psychology"],
+    "accounting": ["accountant", "accountants", "accounting", "auditor", "auditors", "auditing"],
+    "accountant": ["accountant", "accountants", "accounting", "auditor"],
+    "accountants": ["accountant", "accountants", "accounting", "auditor"],
+    "doctor": ["physician", "physicians", "doctor", "doctors", "medical doctor", "surgeon"],
+    "physiotherapist": ["physical therapist", "physical therapists", "physiotherapist", "physiotherapists", "physiotherapy"],
+    "physiotherapy": ["physical therapist", "physical therapists", "physiotherapist", "physiotherapists", "physiotherapy"],
+    "film director": ["film director", "motion picture director", "director", "producers and directors", "filmmaker"],
+    "legal researcher": ["legal researcher", "lawyer", "paralegal", "legal assistant", "judicial law clerk", "law clerk"],
+    "frontend developer": ["frontend developer", "front end developer", "web developer", "web and digital interface designers", "ui developer"],
+    "backend developer": ["backend developer", "back end developer", "software developer", "computer programmer", "database architect"],
+    "architecture": ["architect", "architects", "architectural", "architecture", "landscape architect"],
+    "architect": ["architect", "architects", "architectural", "architecture"],
+}
+
+_UNIFIED_CACHE = None
+
+def get_unified_careers() -> list[dict]:
+    global _UNIFIED_CACHE
+    if _UNIFIED_CACHE is not None:
+        return _UNIFIED_CACHE
+
+    unified = []
+    seen = set()
+
+    for c in CAREERS:
+        seen.add(c["slug"])
+        ext = CAREER_EXTENDED_INFO.get(c["slug"], {})
+        sal = ext.get("salary_india", {"entry": "₹4.5 - ₹8 LPA", "mid": "₹12 - ₹20 LPA", "senior": "₹22 - ₹42+ LPA"})
+        unified.append({
+            "title": c["title"],
+            "slug": c["slug"],
+            "code": c.get("code", "IRC"),
+            "field": c.get("field", "General"),
+            "skills": c.get("skills", []),
+            "software_tools": [],
+            "alternate_titles": [],
+            "summary": c.get("summary", ""),
+            "description": c.get("summary", ""),
+            "salary_india": sal,
+            "education": c.get("education", "Bachelor's Degree"),
+            "is_curated": True,
+        })
+
+    for oc in ONET_CAREERS:
+        if oc["slug"] not in seen:
+            seen.add(oc["slug"])
+            sal_inr = oc.get("salary_inr", {})
+            sal = {
+                "entry": sal_inr.get("fresher", "₹4 - ₹7 LPA"),
+                "mid": sal_inr.get("mid", "₹10 - ₹18 LPA"),
+                "senior": sal_inr.get("senior", "₹20 - ₹35+ LPA"),
+            }
+            unified.append({
+                "title": oc["title"],
+                "slug": oc["slug"],
+                "code": oc.get("riasec_code", "IRC"),
+                "field": oc.get("field", "General"),
+                "skills": oc.get("skills", []),
+                "software_tools": oc.get("software_tools", []),
+                "alternate_titles": oc.get("alternate_titles", []),
+                "summary": oc.get("description", "")[:150] + ("..." if len(oc.get("description", "")) > 150 else ""),
+                "description": oc.get("description", ""),
+                "salary_india": sal,
+                "education": oc.get("education", "Bachelor's Degree"),
+                "is_curated": False,
+            })
+
+    _UNIFIED_CACHE = unified
+    return _UNIFIED_CACHE
+
+
+def search_unified_careers(
+    q: str | None = None,
+    field: str | None = None,
+    page: int = 1,
+    limit: int = 24,
+    sort: str = "popular",
+) -> dict:
+    unified = get_unified_careers()
+
+    # Precompute field counts across all unified careers
+    field_counts = {}
+    for item in unified:
+        f_name = item.get("field", "General")
+        field_counts[f_name] = field_counts.get(f_name, 0) + 1
+
+    career_by_slug = {c["slug"]: c for c in unified}
+
+    # Filter by field if specified and not 'all'
+    candidates = unified
+    if field and field.strip() and field.lower() != "all":
+        target_f = field.lower().strip()
+        candidates = [c for c in candidates if target_f in c.get("field", "").lower()]
+
+    if not q or not q.strip():
+        # Browsing mode (no search query)
+        filtered = list(candidates)
+        if sort == "title_asc":
+            filtered.sort(key=lambda x: x["title"].lower())
+        elif sort == "title_desc":
+            filtered.sort(key=lambda x: x["title"].lower(), reverse=True)
+        else:
+            # Default "popular" or balanced browse
+            filtered.sort(key=lambda x: (not x.get("is_curated", False), x["title"].lower()))
+
+        total = len(filtered)
+        page = max(1, page)
+        limit = max(1, min(limit, 100))
+        start = (page - 1) * limit
+        end = start + limit
+        page_items = filtered[start:end]
+        total_pages = (total + limit - 1) // limit if total > 0 else 1
+
+        return {
+            "careers": page_items,
+            "total": total,
+            "page": page,
+            "limit": limit,
+            "total_pages": total_pages,
+            "fields": [{"field": k, "count": v} for k, v in sorted(field_counts.items())],
+        }
+
+    # Search mode (q is present)
+    raw_q = q.strip()
+    q_lower = raw_q.lower()
+    clean_q = re.sub(r'[^a-z0-9\s-]', ' ', q_lower).strip()
+    q_tokens = [t for t in clean_q.split() if t]
+
+    synonyms = QUERY_SYNONYMS.get(q_lower, [])
+    for t in q_tokens:
+        if t in QUERY_SYNONYMS:
+            synonyms.extend(QUERY_SYNONYMS[t])
+    synonyms = list(set([s.lower() for s in synonyms]))
+
+    is_explicit_teaching_query = any(w in q_lower for w in ["teacher", "professor", "teaching", "instructor", "faculty", "lecturer"])
+
+    exact_q_regex = re.compile(r'\b' + re.escape(clean_q) + r'\b', re.IGNORECASE) if clean_q else None
+    token_regexes = [re.compile(r'\b' + re.escape(t) + r'\b', re.IGNORECASE) for t in q_tokens]
+
+    scores: dict[str, float] = {}
+    matched_aliases: dict[str, str] = {}
+
+    for c in candidates:
+        slug = c["slug"]
+        score = 0.0
+        title_clean = c["title"].lower()
+        alts = c.get("alternate_titles", [])
+        skills = [s.lower() for s in c.get("skills", [])]
+        tools = [t.lower() for t in c.get("software_tools", [])]
+        all_skills = skills + tools
+        desc = c.get("description", "").lower()
+
+        # 1. Exact canonical title match
+        if title_clean == clean_q or title_clean == q_lower:
+            score += 150.0
+
+        # 2. Canonical title contains exact phrase boundary
+        elif exact_q_regex and exact_q_regex.search(c["title"]):
+            score += 100.0
+
+        # 3. Canonical title contains all query tokens
+        elif token_regexes and all(rgx.search(c["title"]) for rgx in token_regexes):
+            score += 80.0
+
+        # 4. Synonym match on canonical title
+        for syn in synonyms:
+            syn_regex = re.compile(r'\b' + re.escape(syn) + r'\b', re.IGNORECASE)
+            if syn_regex.search(c["title"]):
+                score += 85.0
+                break
+
+        # 5. Alternate titles matching
+        best_alt_match = None
+        best_alt_score = 0.0
+        for at in alts:
+            at_lower = at.lower()
+            if at_lower == clean_q or at_lower == q_lower:
+                if 130.0 > best_alt_score:
+                    best_alt_score = 130.0
+                    best_alt_match = at
+            elif exact_q_regex and exact_q_regex.search(at):
+                if 95.0 > best_alt_score:
+                    best_alt_score = 95.0
+                    best_alt_match = at
+            elif token_regexes and len(token_regexes) > 1 and all(rgx.search(at) for rgx in token_regexes):
+                if 80.0 > best_alt_score:
+                    best_alt_score = 80.0
+                    best_alt_match = at
+            else:
+                for syn in synonyms:
+                    syn_regex = re.compile(r'\b' + re.escape(syn) + r'\b', re.IGNORECASE)
+                    if syn_regex.search(at):
+                        if 75.0 > best_alt_score:
+                            best_alt_score = 75.0
+                            best_alt_match = at
+
+        if best_alt_score > 0:
+            score += best_alt_score
+            matched_aliases[slug] = best_alt_match
+
+        # 6. Skills & Software tools exact word-boundary match
+        for s in all_skills:
+            if exact_q_regex and exact_q_regex.search(s):
+                score += 35.0
+                break
+            elif any(rgx.search(s) for rgx in token_regexes):
+                score += 20.0
+                break
+
+        # 7. Summary / Description match
+        if exact_q_regex and exact_q_regex.search(desc):
+            score += 15.0
+
+        # Postsecondary teacher demotion for general career exploration
+        if not is_explicit_teaching_query and ("teachers, postsecondary" in title_clean or "postsecondary teachers" in title_clean):
+            score -= 100.0
+
+        if score > 0:
+            scores[slug] = score
+
+    # Semantic search integration
+    if len(clean_q) >= 3:
+        try:
+            from matcher import semantic_search
+            sem_results = semantic_search(raw_q, top_k=30, filter_field=field if field and field.lower() != "all" else None)
+            for sr in sem_results:
+                s_slug = sr.get("slug")
+                sim = sr.get("similarity", 0.0)
+                if s_slug in career_by_slug:
+                    # Semantic boost (e.g. 0.50 sim adds +25 pts)
+                    scores[s_slug] = scores.get(s_slug, 0.0) + (sim * 50.0)
+        except Exception as e:
+            print(f"Search semantic integration error: {e}")
+
+    # Sort strictly by match score descending when searching
+    sorted_slugs = sorted(scores.keys(), key=lambda s: scores[s], reverse=True)
+    filtered = []
+    for s in sorted_slugs:
+        item = dict(career_by_slug[s])
+        item["search_score"] = round(scores[s], 2)
+        if s in matched_aliases:
+            item["matched_alias"] = matched_aliases[s]
+        filtered.append(item)
+
+    total = len(filtered)
+    page = max(1, page)
+    limit = max(1, min(limit, 100))
+    start = (page - 1) * limit
+    end = start + limit
+    page_items = filtered[start:end]
+    total_pages = (total + limit - 1) // limit if total > 0 else 1
+
+    return {
+        "careers": page_items,
+        "total": total,
+        "page": page,
+        "limit": limit,
+        "total_pages": total_pages,
+        "fields": [{"field": k, "count": v} for k, v in sorted(field_counts.items())],
+    }
 
 

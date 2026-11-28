@@ -255,7 +255,8 @@ class CareerMatchRequest(BaseModel):
     riasec_scores: dict[str, float]
     code: str = ""
     interests: list[str] = Field(default_factory=list)
-    education: str | None = None
+    education: str | dict[str, Any] | None = None
+    education_details: dict[str, Any] | None = None
     work_style: dict[str, str] = Field(default_factory=dict)
     resume_skills: list[Any] = Field(default_factory=list)
     strengths_note: str | None = Field(default=None, max_length=500)
@@ -476,11 +477,136 @@ def _ai_career_match(profile: dict):
         return None
 
 
+def map_eligibility_category(status_val: str, missing_prereqs: list[str] | None = None, mandatory_licensing: bool = False) -> str:
+    """
+    Standardizes eligibility results into the 3 explicit categories:
+    1. Eligible now
+    2. Possible after further study/training
+    3. Requirements to verify
+    """
+    if status_val in ["direct_eligible", "preferred_pathway"]:
+        return "Eligible now"
+    elif status_val in ["alternative_pathway", "prerequisite_required"]:
+        return "Possible after further study/training"
+    elif status_val == "restricted_ineligible":
+        # Statutory licensing or prerequisite requirements that can be met via further study (e.g. LLB for Law, MBBS for Medicine, CA)
+        return "Possible after further study/training"
+    elif status_val in ["clarification_needed", "career_not_found"]:
+        return "Requirements to verify"
+    return "Requirements to verify"
+
+
+def get_eligible_now_boolean(cat: str) -> bool | None:
+    """
+    Translates standard eligibility categories into the explicit tri-state contract:
+    - True: Eligible now
+    - False: Possible after further study/training
+    - None: Requirements to verify (educational background unverified or clarification required)
+    """
+    if cat == "Eligible now":
+        return True
+    elif cat == "Possible after further study/training":
+        return False
+    return None
+
+
+def enrich_matches_with_eligibility(matches: list[dict], edu_input: Any) -> list[dict]:
+    """
+    Evaluates every candidate in the recommended careers list against the normalized education profile.
+    Uses CareerKnowledgeBase.check_eligibility() without modifying matching scores.
+    Handles missing or unrecognized education safely.
+    """
+    if not matches:
+        return []
+
+    from career_knowledge_base import check_career_eligibility
+
+    # Check if real education input was provided
+    has_education = False
+    if isinstance(edu_input, dict):
+        has_education = any(bool(v) for v in edu_input.values() if v is not None and str(v).strip())
+    elif isinstance(edu_input, str):
+        has_education = bool(edu_input.strip())
+
+    for m in matches:
+        title = m.get("title") or m.get("canonical_title") or ""
+        slug = m.get("slug") or ""
+        lookup_key = title or slug
+
+        if not has_education:
+            cat = "Requirements to verify"
+            expl = "Educational background was not provided. Review entry requirements and recommended qualifications for this occupation."
+            el_now = None
+            m["eligibility"] = {
+                "status": cat,
+                "eligible_now": el_now,
+                "type": "not_provided",
+                "is_eligible": True,
+                "explanation": expl,
+                "missing_prerequisites": [],
+                "recommended_bridge_steps": [],
+                "mandatory_licensing": False,
+            }
+            m["eligible_now"] = el_now
+            m["eligibility_status"] = cat
+            m["eligibility_explanation"] = expl
+            m["recommended_bridge_steps"] = []
+            continue
+
+        try:
+            res = check_career_eligibility(career_identifier=lookup_key, edu_input=edu_input)
+            cat = map_eligibility_category(
+                res.eligibility_type,
+                res.missing_prerequisites,
+                res.mandatory_licensing_required
+            )
+            el_now = get_eligible_now_boolean(cat)
+            m["eligibility"] = {
+                "status": cat,
+                "eligible_now": el_now,
+                "type": res.eligibility_type,
+                "is_eligible": res.is_eligible,
+                "explanation": res.reason,
+                "missing_prerequisites": res.missing_prerequisites,
+                "recommended_bridge_steps": res.recommended_bridge_steps,
+                "mandatory_licensing": res.mandatory_licensing_required,
+                "licensing_details": res.licensing_details,
+            }
+            m["eligible_now"] = el_now
+            m["eligibility_status"] = cat
+            m["eligibility_explanation"] = res.reason
+            m["recommended_bridge_steps"] = res.recommended_bridge_steps
+        except Exception as e:
+            print(f"[enrich_matches_with_eligibility] Error for '{lookup_key}': {e}")
+            cat = "Requirements to verify"
+            expl = "Verify entry requirements and academic pathways for this career."
+            el_now = None
+            m["eligibility"] = {
+                "status": cat,
+                "eligible_now": el_now,
+                "type": "error_fallback",
+                "is_eligible": True,
+                "explanation": expl,
+                "missing_prerequisites": [],
+                "recommended_bridge_steps": [],
+                "mandatory_licensing": False,
+            }
+            m["eligible_now"] = el_now
+            m["eligibility_status"] = cat
+            m["eligibility_explanation"] = expl
+            m["recommended_bridge_steps"] = []
+
+    return matches
+
+
 @app.post("/api/career-match")
 def career_match(req: CareerMatchRequest):
     profile = req.model_dump()
+    edu_input = req.education_details or req.education
+
     ai = _ai_career_match(profile)
     if ai:
+        ai = enrich_matches_with_eligibility(ai, edu_input)
         return {"source": "ai", "matches": ai}
 
     # High-speed Hybrid Vector + Psychological matcher across all 1,016 careers
@@ -495,7 +621,7 @@ def career_match(req: CareerMatchRequest):
                 free_text=req.strengths_note,
                 career_goals=req.career_goals,
                 projects=req.projects,
-                education_level=req.education,
+                education_level=req.education_details or req.education,
                 limit=5
             )
             if matches:
@@ -506,6 +632,7 @@ def career_match(req: CareerMatchRequest):
                         m["software_tools"] = c_info.get("software_tools", [])
                     m["match_level"] = compute_match_level(m.get("score"))
                     m.pop("fit", None)
+                matches = enrich_matches_with_eligibility(matches, edu_input)
                 return {"source": "hybrid_vector", "matches": matches}
     except Exception as e:
         print(f"Hybrid matcher fallback error: {e}")
@@ -519,6 +646,7 @@ def career_match(req: CareerMatchRequest):
             f["field"] = c_info.get("field", "General")
         f["match_level"] = compute_match_level(f.get("score"))
         f.pop("fit", None)
+    fallback_res = enrich_matches_with_eligibility(fallback_res, edu_input)
     return {
         "source": "rule",
         "matches": fallback_res,
@@ -622,7 +750,8 @@ class GenerateRecommendationsRequest(BaseModel):
     riasec_scores: dict[str, float]
     code: str
     interests: list[str] = Field(default_factory=list)
-    education: str | None = None
+    education: str | dict[str, Any] | None = None
+    education_details: dict[str, Any] | None = None
     work_style: dict[str, str] = Field(default_factory=dict)
     resume_skills: list[Any] = Field(default_factory=list)
     strengths_note: str | None = None
@@ -1365,6 +1494,10 @@ def counselor_generate_recommendations(req: GenerateRecommendationsRequest):
         m["match_level"] = compute_match_level(m["score"])
         m.pop("fit", None)
 
+    # Enrich recommendations with academic eligibility & realistic pathway verification
+    edu_input = req.education_details or req.education
+    matches = enrich_matches_with_eligibility(matches, edu_input)
+
     return {
         "source": source,
         "matches": matches[:5],
@@ -1928,101 +2061,14 @@ def list_careers(
     limit: int = 24,
     sort: str = "popular"
 ):
-    from careers import ONET_CAREERS, CAREER_EXTENDED_INFO
-
-    # 1. Build unified career repository
-    unified = []
-    seen = set()
-
-    # Add curated CAREERS first
-    for c in CAREERS:
-        seen.add(c["slug"])
-        ext = CAREER_EXTENDED_INFO.get(c["slug"], {})
-        sal = ext.get("salary_india", {"entry": "₹4.5 - ₹8 LPA", "mid": "₹12 - ₹20 LPA", "senior": "₹22 - ₹42+ LPA"})
-        unified.append({
-            "title": c["title"],
-            "slug": c["slug"],
-            "code": c.get("code", "IRC"),
-            "field": c.get("field", "General"),
-            "skills": c.get("skills", []),
-            "summary": c.get("summary", ""),
-            "salary_india": sal,
-            "education": c.get("education", "Bachelor's Degree"),
-            "is_curated": True,
-        })
-
-    # Add O*NET careers (all 1,016 careers)
-    for oc in ONET_CAREERS:
-        if oc["slug"] not in seen:
-            seen.add(oc["slug"])
-            sal_inr = oc.get("salary_inr", {})
-            sal = {
-                "entry": sal_inr.get("fresher", "₹4 - ₹7 LPA"),
-                "mid": sal_inr.get("mid", "₹10 - ₹18 LPA"),
-                "senior": sal_inr.get("senior", "₹20 - ₹35+ LPA"),
-            }
-            unified.append({
-                "title": oc["title"],
-                "slug": oc["slug"],
-                "code": oc.get("riasec_code", "IRC"),
-                "field": oc.get("field", "General"),
-                "skills": oc.get("skills", []),
-                "summary": oc.get("description", "")[:150] + ("..." if len(oc.get("description", "")) > 150 else ""),
-                "salary_india": sal,
-                "education": oc.get("education", "Bachelor's Degree"),
-                "is_curated": False,
-            })
-
-    # Available fields with count
-    field_counts = {}
-    for item in unified:
-        f_name = item.get("field", "General")
-        field_counts[f_name] = field_counts.get(f_name, 0) + 1
-
-    # Filter by query
-    filtered = unified
-    if q and q.strip():
-        query = q.lower().strip()
-        filtered = [
-            c for c in filtered
-            if query in c["title"].lower()
-            or query in c.get("field", "").lower()
-            or query in c.get("summary", "").lower()
-            or any(query in s.lower() for s in c.get("skills", []))
-        ]
-
-    # Filter by field
-    if field and field.strip() and field.lower() != "all":
-        target_f = field.lower().strip()
-        filtered = [
-            c for c in filtered
-            if target_f in c.get("field", "").lower()
-        ]
-
-    # Sort
-    if sort == "title_asc":
-        filtered.sort(key=lambda x: x["title"].lower())
-    elif sort == "title_desc":
-        filtered.sort(key=lambda x: x["title"].lower(), reverse=True)
-    elif sort == "popular":
-        filtered.sort(key=lambda x: (not x.get("is_curated", False), x["title"].lower()))
-
-    total = len(filtered)
-    page = max(1, page)
-    limit = max(1, min(limit, 100))
-    start = (page - 1) * limit
-    end = start + limit
-    page_items = filtered[start:end]
-    total_pages = (total + limit - 1) // limit if total > 0 else 1
-
-    return {
-        "careers": page_items,
-        "total": total,
-        "page": page,
-        "limit": limit,
-        "total_pages": total_pages,
-        "fields": [{"field": k, "count": v} for k, v in sorted(field_counts.items())]
-    }
+    from careers import search_unified_careers
+    return search_unified_careers(
+        q=q,
+        field=field,
+        page=page,
+        limit=limit,
+        sort=sort
+    )
 
 
 @app.get("/api/careers/compare")

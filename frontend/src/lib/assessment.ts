@@ -45,12 +45,25 @@ export interface ScoreResult {
   field_scores?: Record<string, number>;
 }
 
+export interface CareerEligibility {
+  status: 'Eligible now' | 'Possible after further study/training' | 'Requirements to verify' | string;
+  eligible_now?: boolean | null;
+  type?: string;
+  is_eligible?: boolean;
+  explanation: string;
+  missing_prerequisites?: string[];
+  recommended_bridge_steps?: string[];
+  mandatory_licensing?: boolean;
+}
+
 export interface CareerMatch {
   title: string;
   slug?: string;
   fit?: number | null;
   score?: number | null;
   match_level?: 'Strong Match' | 'Good Match' | 'Exploratory Match' | string;
+  career_relation?: 'exact_target' | 'closely_related' | 'hybrid' | 'exploratory' | string;
+  career_relation_label?: string;
   why_it_fits: string;
   day_to_day: string;
   key_skills: string[];
@@ -68,6 +81,11 @@ export interface CareerMatch {
   readiness?: 'High' | 'Medium' | 'Developing' | string;
   reranking_reason?: string;
   baseline_rank?: number;
+  eligibility?: CareerEligibility;
+  eligible_now?: boolean | null;
+  eligibility_status?: 'Eligible now' | 'Possible after further study/training' | 'Requirements to verify' | string;
+  eligibility_explanation?: string;
+  recommended_bridge_steps?: string[];
 }
 
 export interface MatchResult {
@@ -124,11 +142,15 @@ export function fetchCareerMatches(payload: {
   riasec_scores: RiasecScores;
   code: string;
   interests: string[];
-  education?: string;
+  education?: string | Record<string, any>;
+  education_details?: Record<string, any>;
   work_style: Record<string, string>;
   resume_skills: string[];
   strengths_note?: string;
   know_me: Record<string, unknown>;
+  career_goals?: string | string[];
+  projects?: Array<Record<string, unknown>>;
+  diagnostic_profile?: DiagnosticProfileData;
 }): Promise<MatchResult> {
   return postJSON<MatchResult>('/api/career-match', payload);
 }
@@ -195,6 +217,7 @@ export interface StatutoryPathway {
   career_id: string;
   title: string;
   slug: string;
+  eligible_now?: boolean | null;
   is_eligible: boolean;
   eligibility_type: string;
   reason: string;
@@ -368,7 +391,8 @@ export function generateDiagnosticRecommendations(payload: {
   riasec_scores: RiasecScores;
   code: string;
   interests: string[];
-  education?: string;
+  education?: string | Record<string, any>;
+  education_details?: Record<string, any>;
   work_style: Record<string, string>;
   resume_skills: string[];
   strengths_note?: string;

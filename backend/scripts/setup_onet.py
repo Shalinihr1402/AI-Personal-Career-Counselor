@@ -372,8 +372,43 @@ def build_onet_dataset():
         skills_rows = parse_tsv_from_zip(zf, "Essential Skills.txt")
         software_rows = parse_tsv_from_zip(zf, "Software Skills.txt")
         job_zones_rows = parse_tsv_from_zip(zf, "Job Zones.txt")
+        sample_titles_rows = parse_tsv_from_zip(zf, "Sample of Reported Titles.txt")
+        job_titles_rows = parse_tsv_from_zip(zf, "Job Titles.txt")
 
     print(f"Loaded {len(occupations_rows)} raw occupations.")
+    print(f"Loaded {len(sample_titles_rows)} reported title samples and {len(job_titles_rows)} lay job titles.")
+
+    # 1. Parse Alternate & Reported Job Titles
+    alt_titles_by_soc: dict[str, list[str]] = {}
+    seen_soc_alts: dict[str, set[str]] = {}
+
+    def add_alt_title(soc_code: str, raw_title: str):
+        if not soc_code or not raw_title:
+            return
+        clean_t = re.sub(r"\s+", " ", raw_title).strip()
+        if not clean_t or len(clean_t) < 2:
+            return
+        t_key = clean_t.lower()
+        if soc_code not in alt_titles_by_soc:
+            alt_titles_by_soc[soc_code] = []
+            seen_soc_alts[soc_code] = set()
+        if t_key not in seen_soc_alts[soc_code]:
+            seen_soc_alts[soc_code].add(t_key)
+            alt_titles_by_soc[soc_code].append(clean_t)
+
+    # Priority A: Survey-verified titles from Sample of Reported Titles.txt
+    for row in sample_titles_rows:
+        soc = row.get("O*NET-SOC Code", "").strip()
+        t = row.get("Reported Job Title", "").strip()
+        add_alt_title(soc, t)
+
+    # Priority B: General industry titles from Job Titles.txt
+    for row in job_titles_rows:
+        soc = row.get("O*NET-SOC Code", "").strip()
+        t = row.get("Job Title", "").strip()
+        add_alt_title(soc, t)
+
+    print(f"Indexed alternate titles across {len(alt_titles_by_soc)} SOC codes.")
 
     # 1. Parse Interests (RIASEC)
     dim_map = {
@@ -537,10 +572,17 @@ def build_onet_dataset():
         if "C" in top_letters:
             pros.append("Structured workflows, operational clarity, and reliability")
 
+        canonical_lower = title.lower()
+        clean_alts = [
+            at for at in alt_titles_by_soc.get(soc, [])
+            if at.lower() != canonical_lower
+        ]
+
         careers.append({
             "soc_code": soc,
             "title": title,
             "slug": slug,
+            "alternate_titles": clean_alts[:35],
             "field": field,
             "education": education,
             "job_zone": int(zone_num) if zone_num.isdigit() else 3,

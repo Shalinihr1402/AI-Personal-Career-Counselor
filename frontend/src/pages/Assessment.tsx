@@ -653,11 +653,32 @@ const Assessment: React.FC = () => {
         ? diagnosticProfile.career_goals
         : (profile?.targetRole ? [profile.targetRole] : []);
 
+      const rawEduDetails = profile?.education_details || (profile as any)?.educationDetails;
+      const structuredEdu = rawEduDetails ? {
+        education_stage: profile?.educationStage || calibratedStage,
+        education_level: rawEduDetails.education_level || profile?.educationStage,
+        education_status: rawEduDetails.education_status,
+        degree: rawEduDetails.degree || profile?.course,
+        specialization: rawEduDetails.specialization || profile?.streamOrBranch,
+        institution: rawEduDetails.institution || profile?.college,
+        completion_year: rawEduDetails.graduation_year || profile?.year,
+        school_stream: rawEduDetails.school_stream,
+        school_board: rawEduDetails.school_board,
+        ...rawEduDetails,
+      } : (profile?.course ? {
+        education_stage: profile?.educationStage || calibratedStage,
+        degree: profile?.course,
+        specialization: profile?.streamOrBranch,
+        institution: profile?.college,
+        completion_year: profile?.year,
+      } : undefined);
+
       const payload = {
         riasec_scores: activeScore.scores,
         code: activeScore.code,
         interests: profile?.interests || [],
         education: [profile?.course, profile?.year].filter(Boolean).join(' — ') || calibratedStage,
+        education_details: structuredEdu,
         work_style: saved?.workStyle || workStyle || {},
         resume_skills: profileSkills,
         strengths_note: profile?.strengthsNote || undefined,

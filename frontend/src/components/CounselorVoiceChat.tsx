@@ -353,11 +353,32 @@ export default function CounselorVoiceChat({
         ? diagnosticProfile.career_goals
         : (profile?.targetRole ? [profile.targetRole] : []);
 
+      const rawEduDetails = profile?.education_details || (profile as any)?.educationDetails;
+      const structuredEdu = rawEduDetails ? {
+        education_stage: profile?.educationStage || stage,
+        education_level: rawEduDetails.education_level || profile?.educationStage,
+        education_status: rawEduDetails.education_status,
+        degree: rawEduDetails.degree || profile?.course,
+        specialization: rawEduDetails.specialization || profile?.streamOrBranch,
+        institution: rawEduDetails.institution || profile?.college,
+        completion_year: rawEduDetails.graduation_year || profile?.year,
+        school_stream: rawEduDetails.school_stream,
+        school_board: rawEduDetails.school_board,
+        ...rawEduDetails,
+      } : (profile?.course ? {
+        education_stage: profile?.educationStage || stage,
+        degree: profile?.course,
+        specialization: profile?.streamOrBranch,
+        institution: profile?.college,
+        completion_year: profile?.year,
+      } : undefined);
+
       const payload = {
         riasec_scores: assessmentScore?.scores || assessment?.scores || { R: 12, I: 19, A: 19, S: 12, E: 19, C: 12 },
         code: hollandCode,
         interests: profile?.interests || [],
         education: [profile?.course, profile?.year].filter(Boolean).join(' — ') || stage,
+        education_details: structuredEdu,
         work_style: assessment?.workStyle || {},
         resume_skills: profileSkills,
         strengths_note: profile?.strengthsNote || undefined,

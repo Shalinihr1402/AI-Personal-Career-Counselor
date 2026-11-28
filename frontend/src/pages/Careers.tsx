@@ -32,6 +32,8 @@ interface CareerListItem {
     senior: string;
   };
   is_curated?: boolean;
+  matched_alias?: string;
+  search_score?: number;
 }
 
 interface FieldCount {
@@ -369,6 +371,18 @@ export default function Careers() {
                     <h3 className="text-base font-black text-[#172638] group-hover:text-[#168C89] transition-colors line-clamp-1">
                       {career.title}
                     </h3>
+
+                    {/* Matched Alternate Title / Alias Badge */}
+                    {career.matched_alias && (
+                      <div className="mt-1.5 inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-amber-50/90 text-amber-900 border border-amber-200 text-[11px] font-medium max-w-full truncate">
+                        <span className="text-[9px] uppercase tracking-wider font-extrabold text-amber-600 shrink-0">
+                          Matched Role:
+                        </span>
+                        <span className="truncate font-semibold text-amber-800">
+                          {career.matched_alias}
+                        </span>
+                      </div>
+                    )}
 
                     {/* Summary */}
                     <p className="text-xs text-[#64748B] mt-2 line-clamp-2 leading-relaxed">

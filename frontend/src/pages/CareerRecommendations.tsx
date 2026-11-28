@@ -50,6 +50,9 @@ export interface RecommendationCardData {
     specialist: string;
   };
   nextStep: string;
+  eligibilityStatus?: string;
+  eligibilityExplanation?: string;
+  recommendedBridgeSteps?: string[];
 }
 
 const DEFAULT_RECOMMENDATIONS: RecommendationCardData[] = [
@@ -219,6 +222,10 @@ export default function CareerRecommendations() {
           ? Math.round(match.fit * 100)
           : Math.max(75, 94 - index * 4);
 
+        const eligStatus = match.eligibility_status || match.eligibility?.status || 'Requirements to verify';
+        const eligExplanation = match.eligibility_explanation || match.eligibility?.explanation;
+        const bridgeSteps = match.recommended_bridge_steps || match.eligibility?.recommended_bridge_steps;
+
         if (matchedDefault) {
           return {
             ...matchedDefault,
@@ -247,6 +254,9 @@ export default function CareerRecommendations() {
             whatToLearnNext: match.missing_skills && match.missing_skills.length > 0
               ? match.missing_skills.slice(0, 3).map((s) => `Target core competency: ${s}`)
               : matchedDefault.whatToLearnNext,
+            eligibilityStatus: eligStatus,
+            eligibilityExplanation: eligExplanation,
+            recommendedBridgeSteps: bridgeSteps,
           };
         }
 
@@ -290,6 +300,9 @@ export default function CareerRecommendations() {
             specialist: `${match.title} Lead / Specialist`,
           },
           nextStep: `Build hands-on practical projects in ${match.key_skills?.[0] || 'core technologies'} and contribute to real-world codebases to boost your profile.`,
+          eligibilityStatus: eligStatus,
+          eligibilityExplanation: eligExplanation,
+          recommendedBridgeSteps: bridgeSteps,
         };
       });
     }
@@ -508,6 +521,23 @@ export default function CareerRecommendations() {
                         <span className="text-[#168C89] font-bold">{item.demand}</span>
                       </div>
 
+                      {item.eligibilityStatus && (
+                        <div className="mt-1 flex items-center gap-1">
+                          <span
+                            className={`inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded border ${
+                              item.eligibilityStatus.toLowerCase() === 'eligible now'
+                                ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                : item.eligibilityStatus.toLowerCase() === 'possible after further study/training'
+                                ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                : 'bg-slate-50 text-slate-700 border-slate-200'
+                            }`}
+                          >
+                            <GraduationCap className="w-2.5 h-2.5" />
+                            <span>{item.eligibilityStatus}</span>
+                          </span>
+                        </div>
+                      )}
+
                       <p className="text-xs text-[#64748B] line-clamp-1 mt-1">
                         {item.summary}
                       </p>
@@ -628,6 +658,64 @@ export default function CareerRecommendations() {
                 </div>
               </div>
             </div>
+
+            {/* Academic Pathway & Entry Eligibility Callout */}
+            {selectedCareer.eligibilityStatus && (
+              <div
+                className={`rounded-2xl p-4 sm:p-5 border transition-all ${
+                  selectedCareer.eligibilityStatus.toLowerCase() === 'eligible now'
+                    ? 'bg-emerald-50/60 border-emerald-200 text-emerald-950'
+                    : selectedCareer.eligibilityStatus.toLowerCase() === 'possible after further study/training'
+                    ? 'bg-amber-50/60 border-amber-200 text-amber-950'
+                    : 'bg-slate-50 border-slate-200 text-slate-900'
+                }`}
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div className="flex items-center gap-2">
+                    <GraduationCap className="w-4 h-4 text-[#168C89]" />
+                    <span className="font-extrabold text-xs sm:text-sm uppercase tracking-wider text-[#142B4A]">
+                      Academic Pathway & Entry Eligibility
+                    </span>
+                  </div>
+                  <span
+                    className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-full border ${
+                      selectedCareer.eligibilityStatus.toLowerCase() === 'eligible now'
+                        ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
+                        : selectedCareer.eligibilityStatus.toLowerCase() === 'possible after further study/training'
+                        ? 'bg-amber-100 text-amber-800 border-amber-300'
+                        : 'bg-slate-200 text-slate-800 border-slate-300'
+                    }`}
+                  >
+                    {selectedCareer.eligibilityStatus.toLowerCase() === 'eligible now' ? (
+                      <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+                    ) : (
+                      <GraduationCap className="w-3 h-3 text-amber-600" />
+                    )}
+                    <span>{selectedCareer.eligibilityStatus}</span>
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+                  {selectedCareer.eligibilityExplanation ||
+                    'Academic requirements and educational pathway evaluated for this role.'}
+                </p>
+                {selectedCareer.recommendedBridgeSteps &&
+                  selectedCareer.recommendedBridgeSteps.length > 0 && (
+                    <div className="mt-3 pt-2.5 border-t border-slate-200/80">
+                      <span className="text-xs font-bold text-[#142B4A] block mb-1">
+                        Recommended Academic & Skill Bridge Steps:
+                      </span>
+                      <ul className="space-y-1">
+                        {selectedCareer.recommendedBridgeSteps.map((step, idx) => (
+                          <li key={idx} className="text-xs text-slate-700 flex items-start gap-1.5">
+                            <span className="text-[#168C89] font-bold">•</span>
+                            <span>{step}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+              </div>
+            )}
 
             {/* 2. Interactive 3-Tab Bar */}
             <div className="flex items-center gap-2 sm:gap-3 overflow-x-auto pb-1">
