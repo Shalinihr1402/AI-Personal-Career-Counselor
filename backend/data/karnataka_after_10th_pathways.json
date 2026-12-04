@@ -1,0 +1,1961 @@
+{
+  "schema_version": "1.0.0",
+  "state_code": "KA",
+  "state_name": "Karnataka",
+  "target_entry_stage": "10th_standard_sslc_or_equivalent",
+  "mediums_supported_initially": ["English"],
+  "planned_mediums": ["Kannada"],
+  "last_verified_date": "2026-12-04",
+  "applicable_academic_year": "2026-27",
+  "disclaimer": "Institutional availability, cutoff marks, and elective combinations vary across individual PU colleges, polytechnics, and ITIs in Karnataka. Formal seat allotment and current-year rules must be verified directly via the cited official portals.",
+  "official_sources": [
+    {
+      "source_id": "src_dpue",
+      "body": "Department of Pre-University Education (DPUE), Government of Karnataka",
+      "url": "https://pue.karnataka.gov.in",
+      "scope": "I & II PUC Academic Structure, 6-Subject Scheme, Stream Combinations"
+    },
+    {
+      "source_id": "src_kseab",
+      "body": "Karnataka School Examination and Assessment Board (KSEAB)",
+      "url": "https://kseab.karnataka.gov.in",
+      "scope": "SSLC (Class 10) & II PUC Public Examinations, Syllabi, II PUC Language Equivalency for ITI"
+    },
+    {
+      "source_id": "src_dte_ka",
+      "body": "Department of Collegiate and Technical Education (DCTE / DTE) Karnataka",
+      "url": "https://dtek.karnataka.gov.in",
+      "scope": "3-Year Polytechnic Diploma Admissions, C-20 Curriculum, Eligibility & Branches"
+    },
+    {
+      "source_id": "src_kea_dcet",
+      "body": "Karnataka Examinations Authority (KEA)",
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "scope": "KCET (UG Professional Admissions) & DCET (Diploma Lateral Entry to 2nd Year B.E./B.Tech)"
+    },
+    {
+      "source_id": "src_dite_ka",
+      "body": "Directorate of Industrial Training and Employment (DITE / DET), Karnataka",
+      "url": "https://cite.karnataka.gov.in",
+      "scope": "Karnataka Government & Private ITI Admissions, Merit List, Lateral Entry Pathways"
+    },
+    {
+      "source_id": "src_dgt_ncvt",
+      "body": "Directorate General of Training (DGT), MSDE, Government of India",
+      "url": "https://www.dgt.gov.in",
+      "scope": "Craftsmen Training Scheme (CTS) NCVT Trade Eligibility, Age Limits & NTC"
+    },
+    {
+      "source_id": "src_dyes_ka",
+      "body": "Department of Youth Empowerment and Sports (DYES), Government of Karnataka",
+      "url": "https://dyes.karnataka.gov.in",
+      "scope": "State Sports Residential Schools & Senior (1st PUC) Sports Hostel Admissions"
+    },
+    {
+      "source_id": "src_sai_nsnis",
+      "body": "Sports Authority of India (SAI) & Netaji Subhas National Institute of Sports (NSNIS)",
+      "url": "https://sportsauthorityofindia.gov.in",
+      "scope": "National Centres of Excellence (NCOE Bengaluru), NSNIS Diploma in Sports Coaching"
+    },
+    {
+      "source_id": "src_nsqf_ugc",
+      "body": "University Grants Commission (UGC) / NSQF Vocational Framework",
+      "url": "https://www.ugc.gov.in",
+      "scope": "NSQF Multi-Exit Framework, D.Voc and B.Voc Vertical Mobility Norms"
+    }
+  ],
+  "pathways": [
+    {
+      "pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "category_code": "puc_science",
+      "name": "Karnataka Pre-University Course (PUC) — Science",
+      "short_name": "PUC Science",
+      "governing_body": "DPUE / KSEAB",
+      "entry_qualification": "SSLC (Class 10) or equivalent (CBSE/ICSE/NIOS) pass",
+      "mediums_supported": ["English"],
+      "duration": "2 Years (I PUC & II PUC)",
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_commerce",
+      "state_code": "KA",
+      "category_code": "puc_commerce",
+      "name": "Karnataka Pre-University Course (PUC) — Commerce",
+      "short_name": "PUC Commerce",
+      "governing_body": "DPUE / KSEAB",
+      "entry_qualification": "SSLC (Class 10) or equivalent pass",
+      "mediums_supported": ["English"],
+      "duration": "2 Years (I PUC & II PUC)",
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_arts",
+      "state_code": "KA",
+      "category_code": "puc_arts",
+      "name": "Karnataka Pre-University Course (PUC) — Arts / Humanities",
+      "short_name": "PUC Arts / Humanities",
+      "governing_body": "DPUE / KSEAB",
+      "entry_qualification": "SSLC (Class 10) or equivalent pass",
+      "mediums_supported": ["English"],
+      "duration": "2 Years (I PUC & II PUC)",
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "category_code": "polytechnic_diploma",
+      "name": "Karnataka Polytechnic Diploma (Engineering & Specialized Non-Engineering)",
+      "short_name": "Polytechnic Diploma",
+      "governing_body": "DTE / DCTE Karnataka",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "mediums_supported": ["English"],
+      "duration": "3 Years (6 Semesters)",
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_iti_trades",
+      "state_code": "KA",
+      "category_code": "iti_vocational",
+      "name": "Industrial Training Institute (ITI) — CTS / NCVT Trades",
+      "short_name": "ITI Trades",
+      "governing_body": "DITE Karnataka / DGT (NCVT)",
+      "entry_qualification": "SSLC / Class 10 pass (Science & Math mandatory for select electrical/electronics trades; Class 8 accepted for select trades)",
+      "mediums_supported": ["English", "Regional / Bilingual (varies by trade & institute)"],
+      "duration": "1 to 2 Years depending on trade",
+      "official_source_url": "https://cite.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_vocational_nsqf",
+      "state_code": "KA",
+      "category_code": "vocational_nsqf",
+      "name": "Vocational & NSQF Skill-Integrated Pathways (D.Voc / KSDC / PMKVY)",
+      "short_name": "Vocational / NSQF",
+      "governing_body": "KSDC / KSEAB / UGC / NCVET",
+      "entry_qualification": "SSLC / Class 10 pass (specific prerequisites vary by sector skill council & institute)",
+      "mediums_supported": ["English"],
+      "duration": "Varies (6 months certificates to 1-3 year D.Voc programs)",
+      "official_source_url": "https://www.ugc.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_sports_education",
+      "state_code": "KA",
+      "category_code": "sports_education",
+      "name": "Sports & Physical Education Pathways (DYES Sports Hostels + PUC / SAI / BPES)",
+      "short_name": "Sports Pathways",
+      "governing_body": "DYES Karnataka / SAI / KSEAB",
+      "entry_qualification": "SSLC / Class 10 pass + District/State level selection trials (for DYES hostels / SAI NCOE)",
+      "mediums_supported": ["English"],
+      "duration": "2 Years (PUC integrated with sports training) followed by 3-4 Year UG degree",
+      "official_source_url": "https://dyes.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    }
+  ],
+  "combinations_and_courses": [
+    {
+      "pathway_id": "ka_puc_sci_pcmb",
+      "parent_pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Science — PCMB (Physics, Chemistry, Mathematics, Biology)",
+      "code": "PCMB",
+      "category": "puc_science",
+      "entry_qualification": "SSLC / Class 10 pass from KSEAB, CBSE, ICSE, or recognized board",
+      "subjects_or_specialization": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Biology",
+        "English (Compulsory Language 1)",
+        "Second Language (Kannada / Hindi / Sanskrit / French / Urdu / Other)"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required legally; individual PU colleges set their own merit cutoffs (often 75%-90%+ in premier Bengaluru/tier-1 colleges, lower in general/government colleges).",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across Government, Aided, and Unaided PU colleges in Karnataka.",
+        "unverified_items": ["College-specific cutoff percentage for current admission cycle"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Science", "Biology", "Physics", "Chemistry"],
+        "skill_tags": ["logical_thinking", "problem_solving", "scientific_inquiry", "analytical_reasoning"],
+        "interest_tags": ["healthcare", "medicine", "science_research", "engineering", "biotechnology", "data_numbers"],
+        "work_orientations": ["academic", "technical", "analytical", "helping_healthcare"],
+        "academic_workload_note": "High quantitative and life-science workload (both Mathematics and Biology)."
+      },
+      "possible_next_qualifications": [
+        "deg_mbbs", "deg_bds", "deg_bsc_nursing", "deg_bpharm", "deg_be_btech", "deg_bsc_biotech_life_sci", "deg_bsc_agri", "deg_bca", "deg_ba_llb"
+      ],
+      "related_future_career_families": [
+        "Healthcare & Medicine",
+        "Physical & Life Sciences",
+        "Engineering & Architecture",
+        "Technology & Computer Science",
+        "Agriculture & Natural Resources"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_sci_pcmc",
+      "parent_pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Science — PCMC (Physics, Chemistry, Mathematics, Computer Science)",
+      "code": "PCMC",
+      "category": "puc_science",
+      "entry_qualification": "SSLC / Class 10 pass from KSEAB, CBSE, ICSE, or recognized board",
+      "subjects_or_specialization": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Computer Science",
+        "English (Compulsory Language 1)",
+        "Second Language (Kannada / Hindi / Sanskrit / Other)"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional merit cutoffs apply at college admission.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across urban and semi-urban PU colleges in Karnataka; select rural colleges may offer PCMB only.",
+        "unverified_items": ["College-specific cutoff percentage", "Availability in smaller rural PU colleges"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Computer Applications", "Coding", "Physics", "Science"],
+        "skill_tags": ["logical_thinking", "problem_solving", "technical_ability", "quantitative_reasoning"],
+        "interest_tags": ["coding_tech", "data_numbers", "engineering", "ai_ml", "cybersecurity", "design_tech"],
+        "work_orientations": ["technical", "academic", "analytical"],
+        "academic_workload_note": "Strong focus on Mathematics, Physics, and programming logic; does NOT include Biology (so MBBS/BDS/Nursing are excluded)."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech", "deg_bca", "deg_bsc_cs_data", "deg_barch", "deg_bdes", "deg_bcom", "deg_bba", "deg_ba_llb"
+      ],
+      "related_future_career_families": [
+        "Technology & Computer Science",
+        "Data & AI",
+        "Engineering & Architecture",
+        "Arts, Design & Media",
+        "Business, Management & Finance"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_sci_pcme",
+      "parent_pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Science — PCME (Physics, Chemistry, Mathematics, Electronics)",
+      "code": "PCME",
+      "category": "puc_science",
+      "entry_qualification": "SSLC / Class 10 pass from KSEAB, CBSE, ICSE, or recognized board",
+      "subjects_or_specialization": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Electronics",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional merit cutoffs apply.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered in select PU colleges that have Electronics laboratory sanction (not offered at all PU colleges).",
+        "unverified_items": ["Exact list of PU colleges offering PCME in a given taluk/district"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Physics", "Mathematics", "Science", "Computer Applications"],
+        "skill_tags": ["logical_thinking", "technical_ability", "practical_ability", "problem_solving"],
+        "interest_tags": ["engineering", "hardware_robotics", "coding_tech", "electronics"],
+        "work_orientations": ["technical", "practical", "academic"],
+        "academic_workload_note": "Strong alignment for ECE, EEE, Robotics, IoT, and Embedded Engineering; preserves full PCM eligibility."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech", "deg_bsc_electronics_physics", "deg_bca", "deg_barch"
+      ],
+      "related_future_career_families": [
+        "Engineering & Architecture",
+        "Technology & Computer Science",
+        "Installation & Maintenance"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_sci_pcms",
+      "parent_pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Science — PCMS (Physics, Chemistry, Mathematics, Statistics)",
+      "code": "PCMS",
+      "category": "puc_science",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Statistics",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional merit cutoffs apply.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered in select PU colleges in Karnataka; students must verify availability at target colleges.",
+        "unverified_items": ["College-specific availability and seat intake"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Science", "Physics"],
+        "skill_tags": ["logical_thinking", "problem_solving", "quantitative_reasoning"],
+        "interest_tags": ["data_numbers", "science_research", "business_finance", "coding_tech"],
+        "work_orientations": ["academic", "analytical", "technical"],
+        "academic_workload_note": "Strong quantitative track ideal for Statistics, Data Science, Actuarial Science, and Engineering."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech", "deg_bsc_cs_data", "deg_bsc_math_stats", "deg_bca", "deg_bcom", "deg_bba"
+      ],
+      "related_future_career_families": [
+        "Data & AI",
+        "Business, Management & Finance",
+        "Engineering & Architecture",
+        "Technology & Computer Science"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_sci_pcbh",
+      "parent_pathway_id": "ka_puc_science",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Science — PCBH (Physics, Chemistry, Biology, Home Science)",
+      "code": "PCBH",
+      "category": "puc_science",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Home Science",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional cutoffs vary. Keeps NEET-UG / Allied Health eligibility active without higher Mathematics.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered in select PU colleges in Karnataka.",
+        "unverified_items": ["College-level availability across districts"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Biology", "Art"],
+        "skill_tags": ["scientific_inquiry", "communication", "creativity"],
+        "interest_tags": ["healthcare", "medicine", "nutrition", "social_helping", "science_research"],
+        "work_orientations": ["helping_healthcare", "academic", "practical"],
+        "academic_workload_note": "Suitable for Biology/Healthcare-focused students who prefer avoiding 11th/12th Mathematics. Excludes B.E./B.Tech engineering."
+      },
+      "possible_next_qualifications": [
+        "deg_mbbs", "deg_bds", "deg_bsc_nursing", "deg_bpharm", "deg_bsc_biotech_life_sci", "deg_bsc_nutrition_home_sci"
+      ],
+      "related_future_career_families": [
+        "Healthcare & Medicine",
+        "Physical & Life Sciences",
+        "Personal Care & Services",
+        "Education & Training"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_com_ceba",
+      "parent_pathway_id": "ka_puc_commerce",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Commerce — CEBA (Computer Science, Economics, Business Studies, Accountancy)",
+      "code": "CEBA",
+      "category": "puc_commerce",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Computer Science",
+        "Economics",
+        "Business Studies",
+        "Accountancy",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional merit cutoffs apply.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across private, aided, and many government PU colleges in Karnataka.",
+        "unverified_items": ["College-specific cutoff percentage"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Social Studies", "Mathematics", "Computer Applications", "Coding", "English"],
+        "skill_tags": ["logical_thinking", "communication", "leadership_teamwork", "technical_ability"],
+        "interest_tags": ["business_finance", "coding_tech", "data_numbers", "entrepreneurship"],
+        "work_orientations": ["business", "technical", "academic"],
+        "academic_workload_note": "Bridges Commerce with Computer Science—allows BCA and IT pathways alongside B.Com/BBA/CA."
+      },
+      "possible_next_qualifications": [
+        "deg_bcom", "deg_bba", "deg_bca", "qual_ca_foundation", "deg_ba_llb", "deg_bsc_cs_data"
+      ],
+      "related_future_career_families": [
+        "Business, Management & Finance",
+        "Technology & Computer Science",
+        "Sales & Business Development",
+        "Law & Public Policy"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_com_seba",
+      "parent_pathway_id": "ka_puc_commerce",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Commerce — SEBA (Statistics, Economics, Business Studies, Accountancy)",
+      "code": "SEBA",
+      "category": "puc_commerce",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Statistics",
+        "Economics",
+        "Business Studies",
+        "Accountancy",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; institutional merit cutoffs apply.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Commonly offered in Karnataka Commerce PU colleges.",
+        "unverified_items": ["College-specific cutoff percentage"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Social Studies", "Economics"],
+        "skill_tags": ["logical_thinking", "quantitative_reasoning", "problem_solving", "leadership_teamwork"],
+        "interest_tags": ["business_finance", "data_numbers", "analytics", "banking"],
+        "work_orientations": ["business", "analytical", "academic"],
+        "academic_workload_note": "Strong quantitative commerce option for Finance, Economics, Data Analytics, Actuarial Science, and CA."
+      },
+      "possible_next_qualifications": [
+        "deg_bcom", "deg_bba", "deg_bsc_economics_stats", "qual_ca_foundation", "deg_ba_llb", "deg_bca"
+      ],
+      "related_future_career_families": [
+        "Business, Management & Finance",
+        "Data & AI",
+        "Sales & Business Development",
+        "Law & Public Policy"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_com_heba",
+      "parent_pathway_id": "ka_puc_commerce",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Commerce — HEBA (History, Economics, Business Studies, Accountancy)",
+      "code": "HEBA",
+      "category": "puc_commerce",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "History",
+        "Economics",
+        "Business Studies",
+        "Accountancy",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; well-suited even if Mathematics is challenging.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Offered across many Karnataka government, aided, and private PU colleges.",
+        "unverified_items": ["College-specific cutoff percentage"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Social Studies", "History", "English"],
+        "skill_tags": ["communication", "leadership_teamwork", "writing_analysis"],
+        "interest_tags": ["business_finance", "law_policy", "management", "social_sciences"],
+        "work_orientations": ["business", "social", "academic"],
+        "academic_workload_note": "Blends Commerce fundamentals with History/Policy; avoids advanced Mathematics or Coding."
+      },
+      "possible_next_qualifications": [
+        "deg_bcom", "deg_bba", "deg_ba_llb", "qual_ca_foundation", "deg_ba_econ_humanities"
+      ],
+      "related_future_career_families": [
+        "Business, Management & Finance",
+        "Law & Public Policy",
+        "Sales & Business Development",
+        "Operations & Administration"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_com_meba",
+      "parent_pathway_id": "ka_puc_commerce",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Commerce — BEBA / MEBA (Basic Mathematics, Economics, Business Studies, Accountancy)",
+      "code": "BEBA/MEBA",
+      "category": "puc_commerce",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Basic Mathematics",
+        "Economics",
+        "Business Studies",
+        "Accountancy",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; Basic Mathematics supports CA/CFA/Economics quantitative tracks.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered in select PU colleges in Karnataka (often named BEBA, MEBA, or EBAM depending on institution).",
+        "unverified_items": ["Specific college offering code (BEBA vs MEBA vs MSBA)"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Social Studies"],
+        "skill_tags": ["logical_thinking", "problem_solving", "quantitative_reasoning"],
+        "interest_tags": ["business_finance", "data_numbers", "banking", "accounting"],
+        "work_orientations": ["business", "analytical", "academic"],
+        "academic_workload_note": "Helpful if targeting Chartered Accountancy, CFA, or Economics Honours where Basic Math is preferred."
+      },
+      "possible_next_qualifications": [
+        "deg_bcom", "deg_bba", "deg_bsc_economics_stats", "qual_ca_foundation", "deg_bca", "deg_ba_llb"
+      ],
+      "related_future_career_families": [
+        "Business, Management & Finance",
+        "Data & AI",
+        "Law & Public Policy"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_puc_arts_heps",
+      "parent_pathway_id": "ka_puc_arts",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Arts — HEPS (History, Economics, Political Science, Sociology)",
+      "code": "HEPS",
+      "category": "puc_arts",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "History",
+        "Economics",
+        "Political Science",
+        "Sociology",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Open to all SSLC pass students across boards.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Most widely offered Arts / Humanities combination across Karnataka PU colleges.",
+        "unverified_items": []
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Social Studies", "English", "Second Language"],
+        "skill_tags": ["communication", "leadership_teamwork", "creativity", "critical_reading"],
+        "interest_tags": ["social_helping", "law_policy", "writing_media", "teaching_education", "civil_services"],
+        "work_orientations": ["social", "academic", "creative"],
+        "academic_workload_note": "Strong foundation for Law (BA-LLB), UPSC/KPSC Civil Services, Public Policy, Social Work, and Teaching."
+      },
+      "possible_next_qualifications": [
+        "deg_ba_llb", "deg_ba_econ_humanities", "deg_bsw", "deg_bjmc", "deg_bdes", "deg_bba"
+      ],
+      "related_future_career_families": [
+        "Law & Public Policy",
+        "Community & Social Services",
+        "Education & Training",
+        "Arts, Design & Media",
+        "Business, Management & Finance"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_arts_hepg",
+      "parent_pathway_id": "ka_puc_arts",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Arts — HEPG (History, Economics, Political Science, Geography)",
+      "code": "HEPG",
+      "category": "puc_arts",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "History",
+        "Economics",
+        "Political Science",
+        "Geography",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Open to all SSLC pass students across boards.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered in select Arts PU colleges having Geography faculty/lab.",
+        "unverified_items": ["College-level Geography department availability"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Social Studies", "Science", "English"],
+        "skill_tags": ["communication", "analytical_reasoning", "critical_reading"],
+        "interest_tags": ["law_policy", "environment_earth", "social_helping", "civil_services"],
+        "work_orientations": ["academic", "social", "practical"],
+        "academic_workload_note": "Valuable for Urban Planning, GIS/Spatial Analysis, Environmental Policy, and Civil Services."
+      },
+      "possible_next_qualifications": [
+        "deg_ba_econ_humanities", "deg_ba_llb", "deg_bjmc", "deg_bdes"
+      ],
+      "related_future_career_families": [
+        "Law & Public Policy",
+        "Agriculture & Natural Resources",
+        "Education & Training",
+        "Community & Social Services"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_puc_arts_psych_media",
+      "parent_pathway_id": "ka_puc_arts",
+      "state_code": "KA",
+      "course_or_stream_name": "PUC Arts — Psychology / Journalism / Optional English Humanities",
+      "code": "HEPy / Opt-Eng / Journalism",
+      "category": "puc_arts",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Psychology (or Sociology / Optional English / Journalism)",
+        "History / Political Science / Economics (varies by college combination)",
+        "English (Compulsory Language 1)",
+        "Second Language"
+      ],
+      "duration": "2 Years (I PUC & II PUC)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Board pass required; Psychology/Journalism combinations vary significantly by institution.",
+        "selection_mode": "board_pass_institutional_merit",
+        "institutional_availability": "select_institutions",
+        "availability_note": "Offered selectively in urban/major PU colleges (verify specific 4-subject pairing such as PEPy, HEPy, or JPPs at college).",
+        "unverified_items": ["Exact 4-subject pairing varies across PU colleges"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["English", "Social Studies", "Art", "Biology"],
+        "skill_tags": ["creativity", "communication", "empathy", "artistic_ability"],
+        "interest_tags": ["design_creativity", "writing_media", "social_helping", "psychology", "mental_health"],
+        "work_orientations": ["creative", "social", "academic"],
+        "academic_workload_note": "Strong base for Psychology, Mass Communication, Content Strategy, UI/UX Research, and Design."
+      },
+      "possible_next_qualifications": [
+        "deg_ba_psychology", "deg_bjmc", "deg_bdes", "deg_ba_llb", "deg_ba_econ_humanities"
+      ],
+      "related_future_career_families": [
+        "Community & Social Services",
+        "Arts, Design & Media",
+        "Healthcare & Medicine",
+        "Law & Public Policy",
+        "Education & Training"
+      ],
+      "official_source_url": "https://pue.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_dip_cse",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Computer Science & Engineering (CSE)",
+      "code": "DIP-CSE",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Programming (C / Python / Java)",
+        "Data Structures & DBMS",
+        "Web Technologies & Networking",
+        "Operating Systems & Software Engineering",
+        "Practical Lab & Final Year Capstone Project"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC (Karnataka) or equivalent; merit-list allotment (NO entrance exam for 1st-year Diploma). Karnataka domicile/5-year study rule applies for govt quota.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across Government, Aided, and Private Polytechnics under DTE Karnataka.",
+        "unverified_items": ["College-wise merit rank cutoff for current counseling round"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Computer Applications", "Coding", "Mathematics", "Science"],
+        "skill_tags": ["technical_ability", "practical_ability", "logical_thinking", "problem_solving"],
+        "interest_tags": ["coding_tech", "data_numbers", "ai_ml", "web_development"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Hands-on lab-intensive computing education; enables direct junior tech roles OR 2nd-year B.E./B.Tech lateral entry via DCET."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech_lateral_dcet", "deg_bca", "deg_bvoc_it"
+      ],
+      "related_future_career_families": [
+        "Technology & Computer Science",
+        "Data & AI",
+        "Engineering & Architecture"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_dip_ece",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Electronics & Communication Engineering (ECE)",
+      "code": "DIP-ECE",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Analog & Digital Electronics",
+        "Microcontrollers & Embedded Systems",
+        "Communication Systems & VLSI Basics",
+        "PCB Testing & Troubleshooting Labs"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; state merit-list admission via DTE Karnataka (no 1st-year entrance exam).",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across Government and Private Polytechnics in Karnataka.",
+        "unverified_items": ["College-wise merit rank cutoff"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Physics", "Mathematics", "Computer Applications"],
+        "skill_tags": ["technical_ability", "practical_ability", "problem_solving", "logical_thinking"],
+        "interest_tags": ["engineering", "hardware_robotics", "coding_tech", "electronics"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Applied hardware, circuits, embedded programming, and telecom."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech_lateral_dcet", "deg_bvoc_tech"
+      ],
+      "related_future_career_families": [
+        "Engineering & Architecture",
+        "Technology & Computer Science",
+        "Installation & Maintenance",
+        "Manufacturing & Production"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_dip_eee",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Electrical & Electronics Engineering (EEE)",
+      "code": "DIP-EEE",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Electrical Circuits & Machines",
+        "Power Generation, Transmission & Distribution",
+        "Switchgear, Protection & Control Systems",
+        "Industrial Electrical Wiring & Testing Labs"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; merit-based admission via DTE Karnataka.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across DTE Karnataka polytechnics.",
+        "unverified_items": ["College-wise merit rank cutoff"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Physics", "Mathematics"],
+        "skill_tags": ["practical_ability", "technical_ability", "problem_solving"],
+        "interest_tags": ["engineering", "practical_trades", "energy_power"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Practical training in electrical power systems, industrial automation, and EV powertrains."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech_lateral_dcet", "deg_bvoc_tech"
+      ],
+      "related_future_career_families": [
+        "Engineering & Architecture",
+        "Installation & Maintenance",
+        "Manufacturing & Production",
+        "Construction & Trades"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_dip_me",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Mechanical / Automobile Engineering (ME / AE)",
+      "code": "DIP-ME",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Engineering Drawing & CAD Modeling",
+        "Manufacturing Technology & CNC",
+        "Thermal Engineering & Fluid Mechanics",
+        "Machine Design & Industrial Maintenance"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; merit-based admission via DTE Karnataka.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Mechanical Engineering is widely offered; Automobile Engineering is offered in select polytechnics with dedicated workshops.",
+        "unverified_items": ["College-wise merit rank cutoff"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Mathematics", "Art"],
+        "skill_tags": ["practical_ability", "technical_ability", "problem_solving"],
+        "interest_tags": ["engineering", "practical_trades", "manufacturing", "automotive"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Workshop, CAD, and physical machine systems; supports DCET B.E./B.Tech lateral entry or supervisory technical jobs."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech_lateral_dcet", "deg_bvoc_tech"
+      ],
+      "related_future_career_families": [
+        "Engineering & Architecture",
+        "Manufacturing & Production",
+        "Installation & Maintenance",
+        "Transportation & Logistics"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_dip_ce",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Civil Engineering (CE)",
+      "code": "DIP-CE",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Surveying & Geomatics",
+        "Building Construction Materials & Drafting",
+        "Strength of Materials & Concrete Technology",
+        "Structural Estimation & CAD"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; merit-based admission via DTE Karnataka.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across Government and Private Polytechnics in Karnataka.",
+        "unverified_items": ["College-wise merit rank cutoff"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Mathematics", "Science", "Art"],
+        "skill_tags": ["practical_ability", "technical_ability", "problem_solving"],
+        "interest_tags": ["engineering", "architecture_construction", "practical_trades"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Field surveying, structural drafting, and site supervision."
+      },
+      "possible_next_qualifications": [
+        "deg_be_btech_lateral_dcet", "deg_barch"
+      ],
+      "related_future_career_families": [
+        "Engineering & Architecture",
+        "Construction & Trades",
+        "Facilities & Operations"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_dip_commercial_practice",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Commercial Practice (DCP)",
+      "code": "DIP-CP",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Computerized Accounting & Tally",
+        "Modern Office Management & Secretarial Practice",
+        "Business Communication & Stenography / Typewriting",
+        "Business Economics & Mercantile Law"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; non-engineering DTE Karnataka diploma track.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "specialized_or_womens_polytechnics",
+        "availability_note": "Offered selectively in designated general & women's polytechnics across Karnataka (not offered in every engineering polytechnic).",
+        "unverified_items": ["Lateral entry rules into B.Com 2nd year vary by state university"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Social Studies", "English", "Mathematics"],
+        "skill_tags": ["communication", "practical_ability", "leadership_teamwork"],
+        "interest_tags": ["business_finance", "administration", "data_numbers"],
+        "work_orientations": ["business", "practical"],
+        "academic_workload_note": "Practical office administration and accounting alternative to theoretical PUC Commerce."
+      },
+      "possible_next_qualifications": [
+        "deg_bcom", "deg_bba", "deg_bvoc_business"
+      ],
+      "related_future_career_families": [
+        "Business, Management & Finance",
+        "Operations & Administration",
+        "Sales & Business Development"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_dip_adf_arch",
+      "parent_pathway_id": "ka_polytechnic_diploma",
+      "state_code": "KA",
+      "course_or_stream_name": "Polytechnic Diploma in Apparel Design (ADF) / Architecture Assistantship",
+      "code": "DIP-DESIGN",
+      "category": "polytechnic_diploma",
+      "entry_qualification": "SSLC / Class 10 pass with minimum 35% aggregate marks",
+      "subjects_or_specialization": [
+        "Design Principles & Sketching / Drafting",
+        "Pattern Making, Textile Science & Apparel Construction (ADF) OR Architectural CAD & Construction Drawing (Arch)",
+        "Visual Aesthetics & Practical Studio Workshops"
+      ],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": 35.0,
+        "marks_rule_note": "Minimum 35% aggregate in SSLC; non-engineering / design-focused DTE diploma.",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "specialized_or_womens_polytechnics",
+        "availability_note": "Offered primarily in specialized institutions and Government/Aided Women's Polytechnics in Karnataka.",
+        "unverified_items": ["Exact district-level women's vs co-ed polytechnic seat matrix"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Art", "Visual Arts", "English", "Science"],
+        "skill_tags": ["creativity", "artistic_ability", "practical_ability"],
+        "interest_tags": ["design_creativity", "fashion_apparel", "architecture_construction"],
+        "work_orientations": ["creative", "practical"],
+        "academic_workload_note": "Studio and workshop-based applied design program after 10th."
+      },
+      "possible_next_qualifications": [
+        "deg_bdes", "deg_barch", "deg_bvoc_design"
+      ],
+      "related_future_career_families": [
+        "Arts, Design & Media",
+        "Engineering & Architecture",
+        "Manufacturing & Production"
+      ],
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_iti_electrician_electronics",
+      "parent_pathway_id": "ka_iti_trades",
+      "state_code": "KA",
+      "course_or_stream_name": "ITI — Electrician / Electronics Mechanic (NCVT CTS Engineering Trades)",
+      "code": "ITI-ELEC",
+      "category": "iti_vocational",
+      "entry_qualification": "SSLC / Class 10 pass with Science and Mathematics",
+      "subjects_or_specialization": [
+        "Electrical Wiring & Circuit Diagnostics",
+        "AC/DC Machines & Transformer Maintenance (Electrician) OR Digital/PCB Electronics (Electronics Mechanic)",
+        "Workshop Calculation & Science",
+        "Engineering Drawing & Employability Skills"
+      ],
+      "duration": "2 Years",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass with Science and Mathematics",
+        "required_10th_subjects": ["Mathematics", "Science"],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Merit list allocation on 10th marks via DITE Karnataka (no entrance test). Minimum age 14 years as of August 1; no upper age limit.",
+        "age_requirement": "Minimum 14 years as of August 1; no upper age limit (DGT norms)",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Widely offered across Government and Private ITIs in Karnataka (many upgraded as Industry 4.0 hubs).",
+        "unverified_items": ["Institute-specific merit rank cutoff"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Mathematics"],
+        "skill_tags": ["practical_ability", "technical_ability", "problem_solving"],
+        "interest_tags": ["practical_trades", "electronics", "engineering"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Leads to National Trade Certificate (NTC), Apprenticeship, KSEAB II PUC language equivalency, or 2nd-year Polytechnic Diploma lateral entry."
+      },
+      "possible_next_qualifications": [
+        "qual_ntc_ncvt", "puc_equivalency_kseab", "diploma_lateral_entry_iti"
+      ],
+      "related_future_career_families": [
+        "Installation & Maintenance",
+        "Construction & Trades",
+        "Manufacturing & Production"
+      ],
+      "official_source_url": "https://cite.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_iti_mechanical_trades",
+      "parent_pathway_id": "ka_iti_trades",
+      "state_code": "KA",
+      "course_or_stream_name": "ITI — Fitter / Mechanic Motor Vehicle / EV & CNC Trades (NCVT CTS)",
+      "code": "ITI-FIT-MMV",
+      "category": "iti_vocational",
+      "entry_qualification": "SSLC / Class 10 pass (select welding trades accept Class 8 pass)",
+      "subjects_or_specialization": [
+        "Fitting, Turning, Precision Machining & CNC Operations",
+        "Engine Diagnostics, Transmission & Electric Vehicle Systems (MMV/EV)",
+        "Engineering Drawing & Workshop Safety"
+      ],
+      "duration": "1 to 2 Years (Fitter/MMV: 2 Years; Welder: 1 Year)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass (8th pass for Welder under CTS norms)",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Merit-based allocation on qualifying marks via DITE Karnataka; minimum age 14 years as of August 1.",
+        "age_requirement": "Minimum 14 years as of August 1; no upper age limit",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Fitter and MMV widely offered; specialized EV/Robotics CNC modules offered at upgraded Govt ITIs (Tata Tech Industry 4.0 hubs).",
+        "unverified_items": ["Which specific taluk ITIs have upgraded Industry 4.0 EV labs"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Science", "Mathematics"],
+        "skill_tags": ["practical_ability", "technical_ability"],
+        "interest_tags": ["practical_trades", "automotive", "manufacturing", "hands_on_repair"],
+        "work_orientations": ["practical"],
+        "academic_workload_note": "80%+ hands-on workshop training; enables direct factory/PSU apprenticeships or lateral entry into Polytechnic Diploma."
+      },
+      "possible_next_qualifications": [
+        "qual_ntc_ncvt", "puc_equivalency_kseab", "diploma_lateral_entry_iti"
+      ],
+      "related_future_career_families": [
+        "Manufacturing & Production",
+        "Installation & Maintenance",
+        "Transportation & Logistics"
+      ],
+      "official_source_url": "https://cite.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_iti_copa",
+      "parent_pathway_id": "ka_iti_trades",
+      "state_code": "KA",
+      "course_or_stream_name": "ITI — Computer Operator & Programming Assistant (COPA)",
+      "code": "ITI-COPA",
+      "category": "iti_vocational",
+      "entry_qualification": "SSLC / Class 10 pass from recognized board",
+      "subjects_or_specialization": [
+        "Computer Fundamentals & Operating Systems",
+        "Office Productivity, Spreadsheets & Database Management",
+        "Web Design (HTML/CSS/JS) & Basic Programming",
+        "Cyber Hygiene & E-Commerce Tools"
+      ],
+      "duration": "1 Year",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Merit list allocation via DITE Karnataka; minimum age 14 years as of August 1. Note: 1-year ITI trades do NOT grant automatic II PUC equivalency (which requires 2-year NCVT ITI).",
+        "age_requirement": "Minimum 14 years as of August 1; no upper age limit",
+        "selection_mode": "state_merit_no_entrance",
+        "institutional_availability": "widely_offered",
+        "availability_note": "Offered across many Government and Private ITIs in Karnataka.",
+        "unverified_items": ["Lateral entry rules from 1-year COPA to 3-year CSE Diploma (typically 2-year ITI required)"]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Computer Applications", "Coding", "English"],
+        "skill_tags": ["technical_ability", "practical_ability", "logical_thinking"],
+        "interest_tags": ["coding_tech", "office_it", "data_numbers"],
+        "work_orientations": ["practical", "technical"],
+        "academic_workload_note": "Fast 1-year entry into IT support, data entry, and junior office computing."
+      },
+      "possible_next_qualifications": [
+        "qual_ntc_ncvt", "ka_dip_cse", "ka_voc_dvoc_nsqf"
+      ],
+      "related_future_career_families": [
+        "Technology & Computer Science",
+        "Operations & Administration"
+      ],
+      "official_source_url": "https://www.dgt.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "verified_official"
+    },
+    {
+      "pathway_id": "ka_voc_dvoc_nsqf",
+      "parent_pathway_id": "ka_vocational_nsqf",
+      "state_code": "KA",
+      "course_or_stream_name": "NSQF Vocational Pathways — Diploma in Vocation (D.Voc) & KSDC/PMKVY Certifications",
+      "code": "VOC-NSQF",
+      "category": "vocational_nsqf",
+      "entry_qualification": "SSLC / Class 10 pass (sector-specific criteria vary)",
+      "subjects_or_specialization": [
+        "Work-Integrated Sector Training (60% On-Job Training + 40% General Theory)",
+        "Tracks: Healthcare Assistant / Paramedical Support, IT-ITeS, Retail Management, Automotive Service, Media & Design"
+      ],
+      "duration": "6 Months (Certificates) to 1-3 Years (D.Voc modular exit)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Modular NSQF levels; vertical mobility into B.Voc requires verifying recognized board/NSQF credit equivalency with the admitting university.",
+        "selection_mode": "institution_specific",
+        "institutional_availability": "varies_by_institution",
+        "availability_note": "Available only through NCVET/UGC/KSDC approved training partners, community colleges, or universities (not standardized across all colleges).",
+        "unverified_items": [
+          "Exact university-wise B.Voc credit transfer acceptance in Karnataka",
+          "Whether specific short-term vocational certificates satisfy 10+2 PUC equivalency"
+        ]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Computer Applications", "Art", "Science", "Social Studies"],
+        "skill_tags": ["practical_ability", "communication", "technical_ability", "creativity"],
+        "interest_tags": ["practical_trades", "design_creativity", "healthcare", "business_finance"],
+        "work_orientations": ["practical", "creative", "business"],
+        "academic_workload_note": "Skill-first work-integrated model suitable for practical learners seeking early industry exposure."
+      },
+      "possible_next_qualifications": [
+        "deg_bvoc_it", "deg_bvoc_business", "deg_bvoc_design"
+      ],
+      "related_future_career_families": [
+        "Operations & Administration",
+        "Healthcare & Medicine",
+        "Arts, Design & Media",
+        "Sales & Business Development",
+        "Personal Care & Services"
+      ],
+      "official_source_url": "https://www.ugc.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    },
+    {
+      "pathway_id": "ka_sports_dyes_puc",
+      "parent_pathway_id": "ka_sports_education",
+      "state_code": "KA",
+      "course_or_stream_name": "DYES Karnataka Sports Hostel / SAI NCOE + Integrated I & II PUC",
+      "code": "SPORTS-PUC",
+      "category": "sports_education",
+      "entry_qualification": "SSLC / Class 10 pass + Taluk/District/State Sports Selection Trials (Senior Category / 1st PUC)",
+      "subjects_or_specialization": [
+        "Regular I & II PUC Stream (Arts, Commerce, or Science) via KSEAB",
+        "Daily Scientific Sports Training (Athletics, Hockey, Badminton, Swimming, Basketball, Volleyball, Football, etc.)",
+        "Sports Nutrition, Conditioning & Competitive Tournaments"
+      ],
+      "duration": "2 Years (I & II PUC integrated with residential sports training)",
+      "eligibility_requirements": {
+        "minimum_qualification": "SSLC / Class 10 Pass + Proven Sports Trials / Federation Achievement",
+        "required_10th_subjects": [],
+        "minimum_marks_percent": null,
+        "marks_rule_note": "Academic admission to PUC requires SSLC pass; DYES Senior Sports Hostel & SAI NCOE selection strictly requires passing physical battery tests, skill trials, and district/state/national sports achievements.",
+        "selection_mode": "selection_trials_and_merit",
+        "institutional_availability": "district_centers_merit_trials",
+        "availability_note": "DYES Senior Sports Hostels operate at designated centres (e.g. Vidyanagar Bengaluru, Kudige Kodagu, district stadiums); SAI NSSC Bengaluru hosts elite NCOE disciplines.",
+        "unverified_items": [
+          "Annual trial notification dates & discipline-wise vacancy counts",
+          "Age cap thresholds for specific Senior Sports Hostel categories in the current year"
+        ]
+      },
+      "learning_and_aptitude_profile": {
+        "favourite_subjects_match": ["Physical Education", "Sports", "Science", "Social Studies"],
+        "skill_tags": ["practical_ability", "leadership_teamwork", "physical_athleticism"],
+        "interest_tags": ["sports_fitness", "coaching", "team_leadership", "health_wellness"],
+        "work_orientations": ["practical", "social"],
+        "academic_workload_note": "Balances full KSEAB PUC academic credentials with competitive athletics; preserves eligibility for BPES, B.P.Ed., Sports Science, or NSNIS Coaching."
+      },
+      "possible_next_qualifications": [
+        "deg_bpes", "deg_bped_after_ug", "qual_nsnis_coaching", "deg_bsc_sports_science"
+      ],
+      "related_future_career_families": [
+        "Personal Care & Services",
+        "Education & Training",
+        "Arts, Design & Media",
+        "Healthcare & Medicine"
+      ],
+      "official_source_url": "https://dyes.karnataka.gov.in",
+      "verification_date": "2026-12-04",
+      "applicable_academic_year": "2026-27",
+      "verification_status": "partially_verified_institution_varies"
+    }
+  ],
+  "degree_programs": [
+    {
+      "id": "deg_be_btech",
+      "program_name": "B.E. / B.Tech (Bachelor of Engineering / Technology)",
+      "program_level": "undergraduate",
+      "duration_years": "4 Years (or 3 Years via DCET Lateral Entry after Diploma)",
+      "domain_family": "Engineering & Technology",
+      "typical_entrances": ["KCET (KEA)", "COMEDK UGET", "JEE Main"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_be_btech_lateral_dcet",
+      "program_name": "B.E. / B.Tech (2nd Year / 3rd Semester Lateral Entry via DCET)",
+      "program_level": "diploma_lateral",
+      "duration_years": "3 Years",
+      "domain_family": "Engineering & Technology",
+      "typical_entrances": ["Karnataka DCET (KEA)"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_mbbs",
+      "program_name": "MBBS (Bachelor of Medicine & Bachelor of Surgery)",
+      "program_level": "undergraduate",
+      "duration_years": "5.5 Years (4.5 yrs + 1 yr Internship)",
+      "domain_family": "Medical & Healthcare",
+      "typical_entrances": ["NEET-UG", "KEA Medical Counselling"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bds",
+      "program_name": "BDS (Bachelor of Dental Surgery)",
+      "program_level": "undergraduate",
+      "duration_years": "5 Years (4 yrs + 1 yr Internship)",
+      "domain_family": "Medical & Healthcare",
+      "typical_entrances": ["NEET-UG"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_nursing",
+      "program_name": "B.Sc Nursing / Allied Health Sciences",
+      "program_level": "undergraduate",
+      "duration_years": "4 Years",
+      "domain_family": "Medical & Healthcare",
+      "typical_entrances": ["KCET Nursing / KEA Allied Health", "NEET-UG (select institutes)"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bpharm",
+      "program_name": "B.Pharm (Bachelor of Pharmacy)",
+      "program_level": "undergraduate",
+      "duration_years": "4 Years",
+      "domain_family": "Medical & Healthcare",
+      "typical_entrances": ["KCET"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bca",
+      "program_name": "BCA (Bachelor of Computer Applications)",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years (NEP / State Framework)",
+      "domain_family": "Computer Applications & IT",
+      "typical_entrances": ["Merit / University Entrance (CUET / Institutional)"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_cs_data",
+      "program_name": "B.Sc in Computer Science / Data Science / Mathematics",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Computer Applications & Data",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_biotech_life_sci",
+      "program_name": "B.Sc in Biotechnology / Microbiology / Life Sciences",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Biological & Life Sciences",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_agri",
+      "program_name": "B.Sc (Hons) Agriculture / Horticulture",
+      "program_level": "undergraduate",
+      "duration_years": "4 Years",
+      "domain_family": "Agriculture & Natural Resources",
+      "typical_entrances": ["KCET (Agriculture Practical Quota)"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bcom",
+      "program_name": "B.Com (Bachelor of Commerce)",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Commerce & Finance",
+      "typical_entrances": ["Merit / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bba",
+      "program_name": "BBA / BBM (Bachelor of Business Administration)",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Management & Business",
+      "typical_entrances": ["Merit / Institutional Test / IPMAT / CUET"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_ba_llb",
+      "program_name": "5-Year Integrated Law (B.A. LL.B. / BBA LL.B.)",
+      "program_level": "integrated_ug",
+      "duration_years": "5 Years",
+      "domain_family": "Law & Public Policy",
+      "typical_entrances": ["CLAT", "AILET", "KSLU / Institutional Admission"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_ba_psychology",
+      "program_name": "B.A. / B.Sc in Psychology",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Psychology & Social Services",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_ba_econ_humanities",
+      "program_name": "B.A. in Economics / Political Science / History / Sociology",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Humanities & Public Policy",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bjmc",
+      "program_name": "B.A. / B.Sc in Journalism & Mass Communication",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Media & Communications",
+      "typical_entrances": ["Merit / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bdes",
+      "program_name": "B.Des (Bachelor of Design — UI/UX, Graphic, Product, Fashion)",
+      "program_level": "undergraduate",
+      "duration_years": "4 Years",
+      "domain_family": "Design & Creative Arts",
+      "typical_entrances": ["UCEED", "NID DAT", "NIFT", "Institutional Portfolio"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_barch",
+      "program_name": "B.Arch (Bachelor of Architecture)",
+      "program_level": "undergraduate",
+      "duration_years": "5 Years",
+      "domain_family": "Engineering & Architecture",
+      "typical_entrances": ["NATA", "JEE Main Paper 2", "KCET Architecture"],
+      "official_source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bpes",
+      "program_name": "BPES (Bachelor of Physical Education and Sports)",
+      "program_level": "undergraduate",
+      "duration_years": "3 Years",
+      "domain_family": "Sports & Physical Education",
+      "typical_entrances": ["Physical Fitness Test + 10+2 Merit"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bped_after_ug",
+      "program_name": "B.P.Ed. (Bachelor of Physical Education — Requires prior UG degree)",
+      "program_level": "postgraduate",
+      "duration_years": "2 Years (requires completed Bachelor's degree)",
+      "domain_family": "Sports & Physical Education",
+      "typical_entrances": ["University Physical Efficiency Test + Prior UG Degree"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bvoc_it",
+      "program_name": "B.Voc (Bachelor of Vocation — Software / IT / Data / Engineering Tech)",
+      "program_level": "undergraduate",
+      "duration_years": "3 Years (Multi-exit: 1 yr Diploma, 2 yr Adv. Diploma, 3 yr B.Voc)",
+      "domain_family": "Vocational & Applied Tech",
+      "typical_entrances": ["10+2 or Vertical Mobility from Diploma/D.Voc/ITI (verify per university)"],
+      "official_source_url": "https://www.ugc.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bvoc_tech",
+      "program_name": "B.Voc in Applied Engineering / Electronics / Manufacturing Tech",
+      "program_level": "undergraduate",
+      "duration_years": "3 Years (Multi-exit NSQF Degree)",
+      "domain_family": "Vocational & Engineering Tech",
+      "typical_entrances": ["10+2 or Vertical Mobility from Polytechnic Diploma / 2-yr ITI (verify per university)"],
+      "official_source_url": "https://www.ugc.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bvoc_business",
+      "program_name": "B.Voc in Retail Management / Banking / Business Process",
+      "program_level": "undergraduate",
+      "duration_years": "3 Years (Multi-exit NSQF Degree)",
+      "domain_family": "Commerce & Operations",
+      "typical_entrances": ["10+2 or D.Voc / Commercial Practice Diploma (verify per university)"],
+      "official_source_url": "https://www.ugc.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bvoc_design",
+      "program_name": "B.Voc in Apparel Design / Fashion / Interior & Media Production",
+      "program_level": "undergraduate",
+      "duration_years": "3 Years (Multi-exit NSQF Degree)",
+      "domain_family": "Design & Creative Arts",
+      "typical_entrances": ["10+2 or Design Diploma / D.Voc"],
+      "official_source_url": "https://www.ugc.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_electronics_physics",
+      "program_name": "B.Sc in Electronics / Physics / Instrumentation",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Physical Sciences & Electronics",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_math_stats",
+      "program_name": "B.Sc in Mathematics / Statistics / Actuarial Analytics",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Mathematics & Data Science",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_nutrition_home_sci",
+      "program_name": "B.Sc in Nutrition, Dietetics & Home Science",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Healthcare & Nutrition",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_economics_stats",
+      "program_name": "B.Sc / B.A. (Hons) in Economics & Econometrics / Statistics",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Economics & Finance",
+      "typical_entrances": ["Merit / CUET / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsw",
+      "program_name": "BSW (Bachelor of Social Work)",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Community & Social Services",
+      "typical_entrances": ["Merit / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "deg_bsc_sports_science",
+      "program_name": "B.Sc in Sports Science / Exercise & Coaching",
+      "program_level": "undergraduate",
+      "duration_years": "3-4 Years",
+      "domain_family": "Sports & Exercise Science",
+      "typical_entrances": ["10+2 Merit + Sports Trial / University Entrance"],
+      "official_source_url": null,
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    }
+  ],
+  "professional_qualifications": [
+    {
+      "id": "qual_ca_foundation",
+      "name": "Chartered Accountancy (ICAI CA Foundation -> Intermediate -> Final)",
+      "qualification_type": "professional_membership",
+      "issuing_or_reg_body": "Institute of Chartered Accountants of India (ICAI)",
+      "statutory_act": "Chartered Accountants Act, 1949",
+      "eligibility_summary": "CA Foundation registration open after Class 10 (exam after appearing in Class 12); Direct Entry into Intermediate after Graduation (B.Com/M.Com 55% or non-Commerce 60%).",
+      "official_source_url": "https://www.icai.org",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "qual_ntc_ncvt",
+      "name": "National Trade Certificate (NTC) via AITT + Apprenticeship (NAC)",
+      "qualification_type": "national_trade_cert",
+      "issuing_or_reg_body": "DGT / NCVT",
+      "statutory_act": "Apprentices Act, 1961 (for NAC)",
+      "eligibility_summary": "Awarded on passing the All India Trade Test (AITT) after completing an NCVT-affiliated ITI trade.",
+      "official_source_url": "https://www.dgt.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "qual_nsnis_coaching",
+      "name": "NSNIS Diploma in Sports Coaching",
+      "qualification_type": "coaching_diploma",
+      "issuing_or_reg_body": "SAI / Netaji Subhas National Institute of Sports",
+      "statutory_act": null,
+      "eligibility_summary": "Requires 10+2 or Graduation (depending on sports achievement category) plus recognized State/National/International competition medals.",
+      "official_source_url": "https://www.nsnis.org",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "puc_equivalency_kseab",
+      "name": "Karnataka II PUC Academic Equivalency (for 2-Year NCVT ITI Holders)",
+      "qualification_type": "national_trade_cert",
+      "issuing_or_reg_body": "KSEAB / DPUE Karnataka",
+      "statutory_act": null,
+      "eligibility_summary": "Students who passed SSLC + 2-year NCVT ITI can obtain Class 12 (II PUC) equivalency in Karnataka by clearing prescribed language papers (Kannada/Hindi and English) through KSEAB.",
+      "official_source_url": "https://kseab.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "diploma_lateral_entry_iti",
+      "name": "2nd-Year Polytechnic Diploma Lateral Entry (after 2-Year ITI)",
+      "qualification_type": "entrance_exam",
+      "issuing_or_reg_body": "DTE Karnataka",
+      "statutory_act": null,
+      "eligibility_summary": "2-year NCVT ITI graduates after SSLC are eligible for direct admission into the 2nd year (3rd semester) of corresponding 3-year Engineering Polytechnic Diploma branches.",
+      "official_source_url": "https://dtek.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    }
+  ],
+  "education_transitions": [
+    {
+      "id": "tr_10_to_pcmc",
+      "from_stage_type": "class_10",
+      "from_entity_id": "sslc_10th",
+      "to_stage_type": "subject_combination",
+      "to_entity_id": "ka_puc_sci_pcmc",
+      "transition_type": "direct_admission",
+      "required_condition": "SSLC pass; college-level merit cutoff applies.",
+      "source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_pcmc_to_btech",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_puc_sci_pcmc",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_be_btech",
+      "transition_type": "entrance_exam_required",
+      "required_condition": "II PUC pass with Physics & Mathematics (aggregate min marks per KEA/AICTE) + KCET / COMEDK / JEE Main.",
+      "source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_pcmc_to_bca",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_puc_sci_pcmc",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_bca",
+      "transition_type": "direct_admission",
+      "required_condition": "II PUC pass; college merit or university admission test.",
+      "source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_10_to_dip_cse",
+      "from_stage_type": "class_10",
+      "from_entity_id": "sslc_10th",
+      "to_stage_type": "subject_combination",
+      "to_entity_id": "ka_dip_cse",
+      "transition_type": "merit_based_entry",
+      "required_condition": "SSLC pass with min 35% aggregate; Karnataka merit list (no entrance exam).",
+      "source_url": "https://dtek.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_dip_cse_to_btech_dcet",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_dip_cse",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_be_btech_lateral_dcet",
+      "transition_type": "lateral_entry",
+      "required_condition": "3-Year Diploma pass + Karnataka DCET rank for direct 2nd-year B.E./B.Tech entry.",
+      "source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_pcmb_to_mbbs",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_puc_sci_pcmb",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_mbbs",
+      "transition_type": "entrance_exam_required",
+      "required_condition": "II PUC pass with PCB & English (50% general / 40% reserved) + NEET-UG qualification.",
+      "source_url": "https://cetonline.karnataka.gov.in/kea/",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_ceba_to_bca",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_puc_com_ceba",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_bca",
+      "transition_type": "direct_admission",
+      "required_condition": "II PUC Commerce (with Computer Science) pass; university/college admission rules apply.",
+      "source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_iti_elec_to_dip_lateral",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_iti_electrician_electronics",
+      "to_stage_type": "professional_qualification",
+      "to_entity_id": "diploma_lateral_entry_iti",
+      "transition_type": "lateral_entry",
+      "required_condition": "2-Year NCVT ITI pass (after SSLC) eligible for 2nd-year Polytechnic Diploma admission.",
+      "source_url": "https://dtek.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_iti_to_puc_equiv",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_iti_electrician_electronics",
+      "to_stage_type": "puc_equivalency",
+      "to_entity_id": "puc_equivalency_kseab",
+      "transition_type": "language_equivalency",
+      "required_condition": "SSLC + 2-Year NCVT ITI + clearing KSEAB language papers yields II PUC equivalency.",
+      "source_url": "https://kseab.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_sports_puc_to_bpes",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_sports_dyes_puc",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_bpes",
+      "transition_type": "selection_trials",
+      "required_condition": "II PUC pass + University Physical Efficiency Test & sports portfolio.",
+      "source_url": "https://dyes.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_iti_to_dip_ceba_note",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_iti_mechanical_trades",
+      "to_stage_type": "professional_qualification",
+      "to_entity_id": "diploma_lateral_entry_iti",
+      "transition_type": "lateral_entry",
+      "required_condition": "2-Year NCVT ITI (Fitter/MMV) after SSLC eligible for 2nd-year Polytechnic Mechanical/Automobile Diploma.",
+      "source_url": "https://dtek.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    },
+    {
+      "id": "tr_arts_heps_to_law",
+      "from_stage_type": "subject_combination",
+      "from_entity_id": "ka_puc_arts_heps",
+      "to_stage_type": "degree_program",
+      "to_entity_id": "deg_ba_llb",
+      "transition_type": "entrance_exam_required",
+      "required_condition": "II PUC pass + CLAT / AILET / KSLU admission rules.",
+      "source_url": "https://pue.karnataka.gov.in",
+      "verified_date": "2026-12-04",
+      "applicable_year": "2026-27"
+    }
+  ],
+  "career_education_links": {
+    "role_keyword_rules": [
+      {
+        "id": "rule_medicine_mbbs",
+        "title_keywords": ["physician", "surgeon", "pediatrician", "psychiatrist", "cardiologist", "neurologist", "obstetrician", "anesthesiologist"],
+        "degree_or_qual_ids": ["deg_mbbs"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Practicing as a physician requires MBBS + NEET-UG + NMC registration (National Medical Commission Act, 2019).",
+        "required_10th_12th_constraint": "Biology (PCB / PCMB) mandatory in 11th/12th PUC."
+      },
+      {
+        "id": "rule_dentistry_bds",
+        "title_keywords": ["dentist", "orthodontist", "prosthodontist", "oral and maxillofacial"],
+        "degree_or_qual_ids": ["deg_bds"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Requires BDS + NEET-UG + Dental Council of India registration (Dentists Act, 1948).",
+        "required_10th_12th_constraint": "Biology (PCB / PCMB) mandatory in 11th/12th PUC."
+      },
+      {
+        "id": "rule_nursing",
+        "title_keywords": ["registered nurse", "nurse", "midwives", "nursing"],
+        "degree_or_qual_ids": ["deg_bsc_nursing"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Requires B.Sc Nursing / GNM + State Nursing Council registration (Indian Nursing Council Act, 1947).",
+        "required_10th_12th_constraint": "Biology (PCB / PCMB) mandatory in 11th/12th PUC."
+      },
+      {
+        "id": "rule_pharmacy",
+        "title_keywords": ["pharmacist"],
+        "degree_or_qual_ids": ["deg_bpharm"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Requires B.Pharm / D.Pharm + State Pharmacy Council registration (Pharmacy Act, 1948).",
+        "required_10th_12th_constraint": "Physics & Chemistry with Biology or Mathematics in PUC."
+      },
+      {
+        "id": "rule_law",
+        "title_keywords": ["lawyer", "judge", "magistrate", "judicial law clerk", "arbitrator"],
+        "degree_or_qual_ids": ["deg_ba_llb"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Requires 5-Year Integrated LL.B. (after 12th) or 3-Year LL.B. (after graduation) + AIBE (Advocates Act, 1961).",
+        "required_10th_12th_constraint": "Open after PUC Arts, Commerce, or Science."
+      },
+      {
+        "id": "rule_accounting_ca",
+        "title_keywords": ["accountant", "auditor", "tax examiner", "budget analyst"],
+        "degree_or_qual_ids": ["deg_bcom", "qual_ca_foundation", "deg_bba"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Signing statutory audits in India requires ICAI Chartered Accountancy membership (CA Act, 1949); accounting/corporate finance roles accept B.Com/BBA.",
+        "required_10th_12th_constraint": "PUC Commerce (SEBA/CEBA/BEBA/HEBA) or Commercial Practice Diploma preferred."
+      },
+      {
+        "id": "rule_architecture",
+        "title_keywords": ["architect", "landscape architect"],
+        "degree_or_qual_ids": ["deg_barch"],
+        "is_mandatory_statutory": true,
+        "statutory_note": "Architect title requires B.Arch + Council of Architecture registration (Architects Act, 1972) + NATA/JEE Paper 2.",
+        "required_10th_12th_constraint": "Mathematics in PUC (or qualifying 10+3 Diploma per COA norms)."
+      },
+      {
+        "id": "rule_sports_coaching",
+        "title_keywords": ["coach", "scout", "athlete", "fitness", "exercise trainer", "recreation", "umpire", "referee"],
+        "degree_or_qual_ids": ["deg_bpes", "deg_bsc_sports_science", "qual_nsnis_coaching", "deg_bped_after_ug"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Note: B.P.Ed. requires a prior completed Bachelor's degree; directly after 12th/PUC pursue BPES or B.Sc Sports Science alongside competitive sports credentials.",
+        "required_10th_12th_constraint": "DYES Sports Hostel + PUC or regular PUC alongside competitive tournaments."
+      },
+      {
+        "id": "rule_psychology_counseling",
+        "title_keywords": ["psychologist", "counselor", "therapist", "social worker"],
+        "degree_or_qual_ids": ["deg_ba_psychology", "deg_bsw"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Clinical psychology licensure in India requires postgraduate RCI-recognized training; school/career counseling requires Master's/diploma credentials.",
+        "required_10th_12th_constraint": "PUC Arts (Psychology / HEPS) or PUC Science."
+      },
+      {
+        "id": "rule_software_computing",
+        "title_keywords": ["software developer", "web developer", "computer programmer", "computer systems analyst", "information security", "database", "network"],
+        "degree_or_qual_ids": ["deg_be_btech", "deg_be_btech_lateral_dcet", "deg_bca", "deg_bsc_cs_data", "deg_bvoc_it"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Skill and portfolio driven industry; B.E./B.Tech (via PCMC/PCMB or Diploma+DCET) and BCA (also accessible via PUC Commerce CEBA) are standard routes.",
+        "required_10th_12th_constraint": "PUC Science (PCMC/PCMB/PCME/PCMS), Polytechnic Diploma CSE, or PUC Commerce CEBA (for BCA)."
+      },
+      {
+        "id": "rule_graphic_design_media",
+        "title_keywords": ["graphic designer", "art director", "special effects", "animator", "interior designer", "fashion designer", "web and digital interface"],
+        "degree_or_qual_ids": ["deg_bdes", "deg_bvoc_design", "deg_bjmc"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Portfolio & entrance driven (UCEED, NID, NIFT) or via Diploma in Apparel Design / Architecture.",
+        "required_10th_12th_constraint": "Open across PUC Arts, Science, Commerce, or specialized Design Diplomas."
+      },
+      {
+        "id": "rule_skilled_trades_iti",
+        "title_keywords": ["electrician", "machinist", "welder", "automotive", "mechanic", "installer", "repairer", "technician"],
+        "degree_or_qual_ids": ["qual_ntc_ncvt", "diploma_lateral_entry_iti", "deg_be_btech_lateral_dcet", "deg_bvoc_tech"],
+        "is_mandatory_statutory": false,
+        "statutory_note": "Direct entry via NCVT ITI (1-2 yrs) + Apprenticeship, or 3-yr Polytechnic Diploma; 2-yr ITI allows lateral entry to 2nd-yr Diploma.",
+        "required_10th_12th_constraint": "SSLC pass (Science & Math mandatory for Electrician/Electronics Mechanic ITI and DTE Diplomas)."
+      }
+    ],
+    "field_default_degrees": {
+      "Technology & Computer Science": ["deg_be_btech", "deg_be_btech_lateral_dcet", "deg_bca", "deg_bsc_cs_data", "deg_bvoc_it"],
+      "Data & AI": ["deg_bsc_cs_data", "deg_bsc_math_stats", "deg_be_btech", "deg_bsc_economics_stats", "deg_bca"],
+      "Engineering & Architecture": ["deg_be_btech", "deg_be_btech_lateral_dcet", "deg_barch", "deg_bsc_electronics_physics", "deg_bvoc_tech"],
+      "Business, Management & Finance": ["deg_bcom", "deg_bba", "deg_bsc_economics_stats", "qual_ca_foundation", "deg_bvoc_business"],
+      "Healthcare & Medicine": ["deg_mbbs", "deg_bds", "deg_bsc_nursing", "deg_bpharm", "deg_bsc_nutrition_home_sci"],
+      "Physical & Life Sciences": ["deg_bsc_biotech_life_sci", "deg_bsc_math_stats", "deg_bsc_electronics_physics", "deg_ba_psychology"],
+      "Arts, Design & Media": ["deg_bdes", "deg_bjmc", "deg_bvoc_design", "deg_bpes"],
+      "Community & Social Services": ["deg_ba_psychology", "deg_bsw", "deg_ba_econ_humanities", "deg_ba_llb"],
+      "Law & Public Policy": ["deg_ba_llb", "deg_ba_econ_humanities"],
+      "Education & Training": ["deg_ba_econ_humanities", "deg_bsc_math_stats", "deg_bsc_biotech_life_sci", "deg_bped_after_ug"],
+      "Agriculture & Natural Resources": ["deg_bsc_agri", "deg_bsc_biotech_life_sci"],
+      "Installation & Maintenance": ["qual_ntc_ncvt", "diploma_lateral_entry_iti", "deg_be_btech_lateral_dcet", "deg_bvoc_tech"],
+      "Construction & Trades": ["qual_ntc_ncvt", "diploma_lateral_entry_iti", "deg_be_btech_lateral_dcet", "deg_bvoc_tech"],
+      "Manufacturing & Production": ["qual_ntc_ncvt", "diploma_lateral_entry_iti", "deg_be_btech_lateral_dcet", "deg_bvoc_tech"],
+      "Transportation & Logistics": ["qual_ntc_ncvt", "deg_be_btech_lateral_dcet", "deg_bba", "deg_bvoc_business"],
+      "Facilities & Operations": ["qual_ntc_ncvt", "deg_be_btech_lateral_dcet", "deg_bba"],
+      "Operations & Administration": ["deg_bba", "deg_bcom", "deg_bvoc_business"],
+      "Sales & Business Development": ["deg_bba", "deg_bcom", "deg_bvoc_business"],
+      "Hospitality & Food Services": ["deg_bsc_nutrition_home_sci", "deg_bba", "deg_bvoc_business"],
+      "Personal Care & Services": ["deg_bpes", "deg_bsc_nutrition_home_sci", "deg_bvoc_design", "deg_ba_psychology"],
+      "Protective & Security Services": ["deg_ba_econ_humanities", "deg_bpes", "deg_bsc_cs_data"],
+      "General": ["deg_ba_econ_humanities", "deg_bba", "deg_bsc_cs_data"]
+    }
+  }
+}

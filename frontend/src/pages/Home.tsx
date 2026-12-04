@@ -152,6 +152,7 @@ const Home: React.FC = () => {
             <a href="#how-it-works" className="hover:text-teal-300 transition-colors focus-visible:ring-2 focus-visible:ring-[#168C89] outline-none rounded">How It Works</a>
             <a href="#features" className="hover:text-teal-300 transition-colors focus-visible:ring-2 focus-visible:ring-[#168C89] outline-none rounded">Core Features</a>
             <a href="#domains" className="hover:text-teal-300 transition-colors focus-visible:ring-2 focus-visible:ring-[#168C89] outline-none rounded">Subject Domains</a>
+            <Link to="/career-guidance" className="hover:text-teal-300 transition-colors focus-visible:ring-2 focus-visible:ring-[#168C89] outline-none rounded">Career Guidance</Link>
             <Link to="/careers" className="hover:text-teal-300 transition-colors focus-visible:ring-2 focus-visible:ring-[#168C89] outline-none rounded">Career Directory</Link>
           </div>
 

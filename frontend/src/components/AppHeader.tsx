@@ -14,12 +14,14 @@ import {
   Sparkles,
   CalendarCheck,
   Bell,
+  GraduationCap,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useProfile } from '../context/ProfileContext';
 
 const NAV_ITEMS = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
+  { to: '/career-guidance', label: 'Career Guidance', icon: GraduationCap },
   { to: '/recommendations', label: 'Career Matches', icon: Sparkles },
   { to: '/assessment', label: 'Assessment', icon: Compass },
   { to: '/roadmap', label: 'Roadmap', icon: Map },
@@ -45,6 +47,9 @@ export default function AppHeader() {
     }
     if (to === '/dashboard') {
       return pathname === '/dashboard';
+    }
+    if (to === '/career-guidance') {
+      return pathname === '/career-guidance' || pathname === '/after10th';
     }
     if (to === '/recommendations') {
       return pathname === '/recommendations' || pathname === '/career-matches';

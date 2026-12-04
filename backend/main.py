@@ -70,6 +70,7 @@ from careers import (
     slugify,
 )
 from matcher import compute_match_level
+from after10th_router import router as after10th_router
 
 app = FastAPI(
     title="AI Personal Career Counselor API",
@@ -85,6 +86,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(after10th_router)
 
 _AI_ENABLED = _ai_client is not None
 

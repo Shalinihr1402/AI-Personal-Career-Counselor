@@ -14,6 +14,7 @@ import CareerDetail from './pages/CareerDetail'
 import Careers from './pages/Careers'
 import CareerRecommendations from './pages/CareerRecommendations'
 import InterestDiscovery from './pages/InterestDiscovery'
+import After10thGuidance from './pages/After10thGuidance'
 
 function App() {
   return (
@@ -24,10 +25,9 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<Signup />} />
-            <Route
-              path="/onboarding"
-              element={<Onboarding />}
-            />
+            <Route path="/onboarding" element={<Onboarding />} />
+            <Route path="/career-guidance" element={<After10thGuidance />} />
+            <Route path="/after10th" element={<After10thGuidance />} />
             <Route
               path="/dashboard"
               element={
